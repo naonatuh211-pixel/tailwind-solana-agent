@@ -1,0 +1,282 @@
+{
+ "label": "BACKTEST \u2014 reconstructed history, NOT the live record",
+ "caveats": [
+  "Universe is today's top tokens (survivorship bias).",
+  "Historical market cap approximated as price \u00d7 today's supply.",
+  "No 1h momentum, no liquidity/on-chain gates historically.",
+  "The live, hash-chained journal is the real track record."
+ ],
+ "days": 53,
+ "agent_return": -0.2918,
+ "sol_return": -0.4348,
+ "max_drawdown": -0.3118,
+ "closed_picks": 143,
+ "hits": 67,
+ "series": [
+  {
+   "day": "2026-10-15",
+   "value": 10000.0,
+   "sol_value": 10000.0
+  },
+  {
+   "day": "2026-10-16",
+   "value": 10251.52,
+   "sol_value": 10110.41
+  },
+  {
+   "day": "2026-10-17",
+   "value": 9911.31,
+   "sol_value": 10011.78
+  },
+  {
+   "day": "2026-10-18",
+   "value": 9881.69,
+   "sol_value": 9920.12
+  },
+  {
+   "day": "2026-10-19",
+   "value": 9913.41,
+   "sol_value": 9981.35
+  },
+  {
+   "day": "2026-10-20",
+   "value": 9861.94,
+   "sol_value": 10075.2
+  },
+  {
+   "day": "2026-10-21",
+   "value": 10152.49,
+   "sol_value": 10210.38
+  },
+  {
+   "day": "2026-10-22",
+   "value": 10288.63,
+   "sol_value": 10263.4
+  },
+  {
+   "day": "2026-10-23",
+   "value": 9579.34,
+   "sol_value": 9937.22
+  },
+  {
+   "day": "2026-10-24",
+   "value": 9581.45,
+   "sol_value": 9860.2
+  },
+  {
+   "day": "2026-10-25",
+   "value": 9546.69,
+   "sol_value": 9814.96
+  },
+  {
+   "day": "2026-10-26",
+   "value": 9658.7,
+   "sol_value": 9716.64
+  },
+  {
+   "day": "2026-10-27",
+   "value": 9660.75,
+   "sol_value": 9669.92
+  },
+  {
+   "day": "2026-10-28",
+   "value": 9625.8,
+   "sol_value": 9712.59
+  },
+  {
+   "day": "2026-10-29",
+   "value": 9629.65,
+   "sol_value": 9819.86
+  },
+  {
+   "day": "2026-10-30",
+   "value": 9622.37,
+   "sol_value": 9163.2
+  },
+  {
+   "day": "2026-10-31",
+   "value": 9628.27,
+   "sol_value": 9237.91
+  },
+  {
+   "day": "2026-11-01",
+   "value": 9662.84,
+   "sol_value": 9157.51
+  },
+  {
+   "day": "2026-11-02",
+   "value": 9631.23,
+   "sol_value": 9067.57
+  },
+  {
+   "day": "2026-11-03",
+   "value": 9629.8,
+   "sol_value": 8814.73
+  },
+  {
+   "day": "2026-11-04",
+   "value": 9632.76,
+   "sol_value": 8904.73
+  },
+  {
+   "day": "2026-11-05",
+   "value": 9599.05,
+   "sol_value": 9166.91
+  },
+  {
+   "day": "2026-11-06",
+   "value": 9377.44,
+   "sol_value": 8564.01
+  },
+  {
+   "day": "2026-11-07",
+   "value": 9430.81,
+   "sol_value": 8643.52
+  },
+  {
+   "day": "2026-11-08",
+   "value": 9396.15,
+   "sol_value": 8609.13
+  },
+  {
+   "day": "2026-11-09",
+   "value": 9339.84,
+   "sol_value": 8293.51
+  },
+  {
+   "day": "2026-11-10",
+   "value": 9385.8,
+   "sol_value": 8311.81
+  },
+  {
+   "day": "2026-11-11",
+   "value": 9249.51,
+   "sol_value": 7992.06
+  },
+  {
+   "day": "2026-11-12",
+   "value": 9078.77,
+   "sol_value": 7989.23
+  },
+  {
+   "day": "2026-11-13",
+   "value": 9082.63,
+   "sol_value": 7835.31
+  },
+  {
+   "day": "2026-11-14",
+   "value": 9081.03,
+   "sol_value": 7510.67
+  },
+  {
+   "day": "2026-11-15",
+   "value": 8680.36,
+   "sol_value": 6741.34
+  },
+  {
+   "day": "2026-11-16",
+   "value": 8681.8,
+   "sol_value": 6978.28
+  },
+  {
+   "day": "2026-11-17",
+   "value": 8514.89,
+   "sol_value": 6864.01
+  },
+  {
+   "day": "2026-11-18",
+   "value": 8516.67,
+   "sol_value": 7210.08
+  },
+  {
+   "day": "2026-11-19",
+   "value": 8311.45,
+   "sol_value": 7059.65
+  },
+  {
+   "day": "2026-11-20",
+   "value": 8233.43,
+   "sol_value": 7012.74
+  },
+  {
+   "day": "2026-11-21",
+   "value": 8230.58,
+   "sol_value": 6598.96
+  },
+  {
+   "day": "2026-11-22",
+   "value": 8230.67,
+   "sol_value": 6737.77
+  },
+  {
+   "day": "2026-11-23",
+   "value": 8250.06,
+   "sol_value": 6776.48
+  },
+  {
+   "day": "2026-11-24",
+   "value": 8207.49,
+   "sol_value": 6909.65
+  },
+  {
+   "day": "2026-11-25",
+   "value": 7930.81,
+   "sol_value": 6681.46
+  },
+  {
+   "day": "2026-11-26",
+   "value": 7931.91,
+   "sol_value": 6754.76
+  },
+  {
+   "day": "2026-11-27",
+   "value": 7969.2,
+   "sol_value": 6811.42
+  },
+  {
+   "day": "2026-11-28",
+   "value": 8067.08,
+   "sol_value": 6870.41
+  },
+  {
+   "day": "2026-11-29",
+   "value": 7777.33,
+   "sol_value": 6762.24
+  },
+  {
+   "day": "2026-11-30",
+   "value": 7900.66,
+   "sol_value": 6845.32
+  },
+  {
+   "day": "2026-12-01",
+   "value": 7971.64,
+   "sol_value": 6955.9
+  },
+  {
+   "day": "2026-12-02",
+   "value": 7953.92,
+   "sol_value": 6949.77
+  },
+  {
+   "day": "2026-12-03",
+   "value": 7795.88,
+   "sol_value": 6762.06
+  },
+  {
+   "day": "2026-12-04",
+   "value": 7738.89,
+   "sol_value": 6602.39
+  },
+  {
+   "day": "2026-12-05",
+   "value": 7081.14,
+   "sol_value": 5522.31
+  },
+  {
+   "day": "2026-12-06",
+   "value": 7082.39,
+   "sol_value": 5652.16
+  }
+ ]
+}

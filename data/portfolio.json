@@ -1,0 +1,63 @@
+{
+ "inception": "2026-12-06T05:27:56Z",
+ "start_capital": 10000.0,
+ "cash": 2.0463630789890885e-12,
+ "positions": {
+  "starknet": {
+   "symbol": "STRK",
+   "units": 33745.34756255631,
+   "entry_price": 0.058403,
+   "entry_ts": "2026-12-06T05:27:56Z",
+   "sol_entry_price": 58.88
+  },
+  "fight-2": {
+   "symbol": "FIGHT",
+   "units": 95614.08101821304,
+   "entry_price": 0.02091309,
+   "entry_ts": "2026-12-06T05:27:56Z",
+   "sol_entry_price": 58.88
+  },
+  "stonk-3": {
+   "symbol": "STONK",
+   "units": 38745.70270975387,
+   "entry_price": 0.051682,
+   "entry_ts": "2026-12-06T05:27:56Z",
+   "sol_entry_price": 58.88
+  },
+  "quantus": {
+   "symbol": "QTC",
+   "units": 36.4293142707567,
+   "entry_price": 54.86,
+   "entry_ts": "2026-12-06T05:27:56Z",
+   "sol_entry_price": 58.88
+  },
+  "super-inu-2": {
+   "symbol": "SI",
+   "units": 140145.44497574342,
+   "entry_price": 0.01422648,
+   "entry_ts": "2026-12-06T05:47:49Z",
+   "sol_entry_price": 58.68
+  }
+ },
+ "sol_start_price": 58.88,
+ "closed_picks": [
+  {
+   "id": "super-inu-2",
+   "symbol": "SI",
+   "entry_ts": "2026-12-06T05:27:56Z",
+   "exit_ts": "2026-12-06T05:29:32Z",
+   "return": -0.003981137045068306,
+   "sol_return": 0.0005095108695651884,
+   "beat_sol": false
+  },
+  {
+   "id": "arcium",
+   "symbol": "ARX",
+   "entry_ts": "2026-12-06T05:29:32Z",
+   "exit_ts": "2026-12-06T05:47:49Z",
+   "return": -0.01359836110957302,
+   "sol_return": -0.0039042607367170135,
+   "beat_sol": false
+  }
+ ]
+}

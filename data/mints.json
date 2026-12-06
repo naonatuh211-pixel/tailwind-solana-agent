@@ -1,0 +1,42 @@
+{
+ "fight-2": {
+  "m": "8f62NyJGo7He5uWeveTA2JJQf4xzf8aqxkmzxRQ3mxfU",
+  "n": true
+ },
+ "starknet": {
+  "m": "HsRpHQn6VbyMs5b5j5SV6xQ2VvpvvCCzu19GjytVSCoz",
+  "n": false
+ },
+ "quantus": {
+  "m": "Bn9oW3GVKQdgNJG5w5P53dbuZfUtAehwFAniZYry68T8",
+  "n": false
+ },
+ "stonk-3": {
+  "m": "6GmAFSYs4gk3FDao5FzzySQpPZaWsa4rUJHacpMpUNgx",
+  "n": true
+ },
+ "super-inu-2": {
+  "m": "DEW9dSN6QpWyNthphCpMmAbZP1Q4cEKR9xQXAri98WDP",
+  "n": true
+ },
+ "anthropic-xstock": {
+  "m": "XsYzw7XHj8K2WHeoeNQVyevMmzjzXfcJ8tQ4FmdN1DL",
+  "n": false
+ },
+ "anthropic-ondo-tokenized-stock": {
+  "m": "5Kz7Xs8iWvEZFBsyAVDVKgEzNc8KTFxE7eX2Q9jondo",
+  "n": false
+ },
+ "jelly-my-jelly": {
+  "m": "FeR8VBqNRSUD5NtXAj2n3j1dAHkZHfyDktKuLXD4pump",
+  "n": true
+ },
+ "arcium": {
+  "m": "ARXwZkNAtzPfdcoqQiduJn8EPv9fKiDfGn2KyggyDrFs",
+  "n": true
+ },
+ "zerebro": {
+  "m": "8x5VqbHA8D7NkD52uNuS5nnt3PwA8pLD34ymskeSo2Wn",
+  "n": true
+ }
+}

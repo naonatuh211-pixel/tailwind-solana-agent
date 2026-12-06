@@ -1,0 +1,135 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="refresh" content="300">
+<title>Tailwind — the self-accountable Solana momentum agent</title>
+<style>
+:root{--bg:#0b0f14;--card:#131a22;--line:#233041;--txt:#e8eef4;--dim:#8fa3b8;
+--up:#3fb97f;--down:#e05d5d;--accent:#7c6cff;--gold:#e8b64c}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--txt);
+font:15px/1.55 -apple-system,'Segoe UI',Roboto,Helvetica,Arial,sans-serif}
+.wrap{max-width:1060px;margin:0 auto;padding:24px 16px 48px}
+h1{font-size:30px;margin:0 0 2px}h2{font-size:19px;margin:28px 0 10px;color:var(--txt)}
+.sub{color:var(--dim);margin:0 0 18px}
+.ledger{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:12px}
+.stat{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px 16px}
+.stat .k{color:var(--dim);font-size:12px;text-transform:uppercase;letter-spacing:.06em}
+.stat .v{font-size:24px;font-weight:700;margin-top:2px}
+.up{color:var(--up)}.down{color:var(--down)}
+.card{background:var(--card);border:1px solid var(--line);border-radius:12px;
+padding:16px 18px;margin:0 0 12px}
+.card h3{margin:0 0 4px;font-size:17px}
+.meta{color:var(--dim);font-size:13px}
+.score{float:right;background:var(--accent);color:#fff;border-radius:8px;
+padding:2px 10px;font-weight:700}
+.flag{display:inline-block;background:#3a2b12;color:var(--gold);border:1px solid #6b5316;
+border-radius:20px;padding:0 9px;font-size:12px;margin:2px 4px 2px 0}
+table{width:100%;border-collapse:collapse;font-size:13.5px}
+td,th{padding:6px 8px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}
+th{color:var(--dim);font-weight:600}
+.verify{background:#0e2418;border:1px solid #1f5138;border-radius:12px;padding:14px 18px}
+code{background:#0a0e13;border:1px solid var(--line);border-radius:6px;padding:1px 6px}
+footer{color:var(--dim);font-size:13px;margin-top:34px;border-top:1px solid var(--line);padding-top:14px}
+.jentry{border-left:3px solid var(--accent);padding:2px 0 2px 14px;margin:0 0 16px}
+</style></head>
+<body><div class="wrap">
+<h1>🌬️ Tailwind</h1>
+<p class="sub">An autonomous agent that ranks Solana's long tail by <b>momentum</b>
+(rate of change, never level), commits its picks to a paper portfolio, and
+<b>grades itself against just holding SOL</b> — in public, win or lose.
+Last cycle: 2026-12-06T05:47:49Z. Data by Coingecko API.</p>
+
+    <div class="ledger">
+      <div class="stat"><div class="k">Paper portfolio</div>
+        <div class="v">$9,969</div>
+        <div><span class="down">-0.31%</span> since inception</div></div>
+      <div class="stat"><div class="k">Just holding SOL</div>
+        <div class="v">$9,966</div>
+        <div><span class="down">-0.34%</span> same window</div></div>
+      <div class="stat"><div class="k">Agent vs SOL</div>
+        <div class="v"><span class="up">+0.03%</span></div>
+        <div>the agent is ahead — so far</div></div>
+      <div class="stat"><div class="k">Pick hit-rate vs SOL</div>
+        <div class="v">0/2 (0%)</div>
+        <div>closed picks only</div></div>
+      <div class="stat"><div class="k">Record</div>
+        <div class="v">4 cycles</div>
+        <div>since 2026-12-06T05:27:56Z</div></div>
+    </div>
+    <div class="verify" style="margin-top:12px"><b>Tamper-evident record:</b> <span class="up">chain verified · 4 entries</span>.
+    Every decision above was hash-chained to the CoinGecko snapshot that caused it
+    <i>before</i> its outcome was known. Check it yourself:
+    <code>python3 agent.py --verify</code></div>
+<h2>Current picks</h2>
+
+    <div class="card"><span class="score">score 14.939</span>
+      <h3>#1 STRK · Starknet</h3>
+      <div class="meta">$0.059083 · 1h -5.7% · 24h +53.6% ·
+      7d +86.6% · volume accel ×1.0 · turnover 150.2% ·
+      pool reserves $196,856</div>
+      <p>Momentum is mixed but net positive (1h -5.7%, 24h +53.6%, 7d +86.6%). 24h turnover is 150.2% of market cap. top pools hold $196,856 of reserves, so the position is exitable. on-chain check: mint authority still active, no freeze authority.</p><span class="flag">mint authority active (supply can be inflated)</span></div>
+    <div class="card"><span class="score">score 14.24</span>
+      <h3>#2 FIGHT · FIGHT</h3>
+      <div class="meta">$0.0208523 · 1h -0.4% · 24h +6.8% ·
+      7d +607.4% · volume accel ×0.99 · turnover 113.6% ·
+      pool reserves $128,377</div>
+      <p>Momentum is mixed but net positive (1h -0.4%, 24h +6.8%, 7d +607.4%). 24h turnover is 113.6% of market cap. top pools hold $128,377 of reserves, so the position is exitable. on-chain check: mint authority still active, no freeze authority.</p><span class="flag">mint authority active (supply can be inflated)</span><span class="flag">on-chain total supply differs from CoinGecko&#x27;s by 10.5%</span></div>
+    <div class="card"><span class="score">score 13.663</span>
+      <h3>#3 STONK · STONK</h3>
+      <div class="meta">$0.051458 · 1h +2.7% · 24h +15.6% ·
+      7d +62.4% · volume accel ×1.01 · turnover 10.9% ·
+      pool reserves $2,086,869</div>
+      <p>Momentum is positive on all three windows (1h +2.7%, 24h +15.6%, 7d +62.4%). 24h turnover is 10.9% of market cap. top pools hold $2,086,869 of reserves, so the position is exitable. on-chain check: mint authority renounced, no freeze authority. on-chain total supply matches CoinGecko&#x27;s.</p></div>
+    <div class="card"><span class="score">score 11.382</span>
+      <h3>#4 QTC · Quantus</h3>
+      <div class="meta">$54.73 · 1h -0.1% · 24h +9.8% ·
+      7d +99.1% · volume accel ×0.99 · turnover 22.4% ·
+      pool reserves $1,615,367</div>
+      <p>Momentum is mixed but net positive (1h -0.1%, 24h +9.8%, 7d +99.1%). 24h turnover is 22.4% of market cap. top pools hold $1,615,367 of reserves, so the position is exitable. on-chain check: mint authority still active, no freeze authority.</p><span class="flag">mint authority active (supply can be inflated)</span></div>
+    <div class="card"><span class="score">score 11.933</span>
+      <h3>#5 SI · Super Inu</h3>
+      <div class="meta">$0.0142265 · 1h -4.4% · 24h +13.4% ·
+      7d +74.8% · volume accel ×1.0 · turnover 14.4% ·
+      pool reserves $778,648</div>
+      <p>Momentum is mixed but net positive (1h -4.4%, 24h +13.4%, 7d +74.8%). 24h turnover is 14.4% of market cap. top pools hold $778,648 of reserves, so the position is exitable. on-chain check: mint authority renounced, no freeze authority. on-chain total supply matches CoinGecko&#x27;s.</p></div><div class='card'><h3>Rejected by the gates this cycle</h3><table><tr><td>ANTX</td><td>freeze authority active — holders can be frozen; not pickable</td></tr><tr><td>ANTON</td><td>freeze authority active — holders can be frozen; not pickable</td></tr></table></div>
+<h2>Decision journal</h2>
+
+    <div class="jentry"><b>Cycle 4</b> · 2026-12-06T05:47:49Z ·
+    universe 144 · SOL $58.68<br>
+    HOLD STRK, HOLD FIGHT, HOLD STONK, HOLD QTC, BUY SI<br>
+    <span class="meta">Portfolio $9,969 (<span class="down">-0.31%</span>)
+    vs SOL $9,966 (<span class="down">-0.34%</span>) ·
+    entry hash <code>3c582e31b53b3c10…</code></span></div>
+    <div class="jentry"><b>Cycle 3</b> · 2026-12-06T05:32:35Z ·
+    universe 143 · SOL $58.83<br>
+    HOLD FIGHT, HOLD STRK, HOLD QTC, HOLD STONK, HOLD ARX<br>
+    <span class="meta">Portfolio $10,001 (<span class="up">+0.01%</span>)
+    vs SOL $9,992 (<span class="down">-0.08%</span>) ·
+    entry hash <code>28573ca1165f75c8…</code></span></div>
+    <div class="jentry"><b>Cycle 2</b> · 2026-12-06T05:29:32Z ·
+    universe 165 · SOL $58.91<br>
+    HOLD STRK, HOLD FIGHT, HOLD QTC, HOLD STONK, BUY ARX<br>
+    <span class="meta">Portfolio $10,017 (<span class="up">+0.17%</span>)
+    vs SOL $10,005 (<span class="up">+0.05%</span>) ·
+    entry hash <code>4a2ed926a81f5bd0…</code></span></div>
+    <div class="jentry"><b>Cycle 1</b> · 2026-12-06T05:27:56Z ·
+    universe 166 · SOL $58.88<br>
+    BUY FIGHT, BUY STRK, BUY QTC, BUY STONK, BUY SI<br>
+    <span class="meta">Portfolio $10,000 (<span class="up">+0.00%</span>)
+    vs SOL $10,000 (<span class="up">+0.00%</span>) ·
+    entry hash <code>8d3aacdfc078019c…</code></span></div>
+<footer>
+<b>How it decides:</b> deterministic scoring over CoinGecko market data —
+multi-window momentum (1h/24h/7d, saturating-transformed so one parabolic print
+cannot dominate), adjusted for volatility, volume acceleration
+measured against the agent's own snapshot history, and turnover. No LLM touches
+a decision. Candidates must pass a liquidity gate (real pool reserves via
+CoinGecko's onchain data) and read-only Solana checks (mint/freeze authorities,
+total supply vs CoinGecko's) before they can be picked. Paper portfolio only:
+no wallet, no transactions, no real money — the agent's actions are its
+published, pre-committed decisions. Past paper performance is not a promise of
+anything; that is rather the point of publishing it.<br><br>
+Data by Coingecko API · On-chain data via public Solana RPC (read-only) ·
+Built for the Superteam × CoinGecko Long Tail Hackathon, AI Agents track.
+</footer>
+</div></body></html>
