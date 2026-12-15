@@ -1,42 +1,28 @@
 {
  "inception": "2026-12-06T05:27:56Z",
  "start_capital": 10000.0,
- "cash": 2.0463630789890885e-12,
+ "cash": -9.094947017729282e-13,
  "positions": {
-  "starknet": {
-   "symbol": "STRK",
-   "units": 33745.34756255631,
-   "entry_price": 0.058403,
-   "entry_ts": "2026-12-06T05:27:56Z",
-   "sol_entry_price": 58.88
-  },
   "fight-2": {
    "symbol": "FIGHT",
-   "units": 95614.08101821304,
-   "entry_price": 0.02091309,
-   "entry_ts": "2026-12-06T05:27:56Z",
-   "sol_entry_price": 58.88
+   "units": 59307.41283934694,
+   "entry_price": 0.03163742,
+   "entry_ts": "2026-12-13T02:19:37Z",
+   "sol_entry_price": 57.5
   },
-  "stonk-3": {
-   "symbol": "STONK",
-   "units": 38745.70270975387,
-   "entry_price": 0.051682,
-   "entry_ts": "2026-12-06T05:27:56Z",
-   "sol_entry_price": 58.88
+  "silencio": {
+   "symbol": "SLC",
+   "units": 4864187.846485033,
+   "entry_price": 0.00050394,
+   "entry_ts": "2026-12-14T13:19:39Z",
+   "sol_entry_price": 57.15
   },
-  "quantus": {
-   "symbol": "QTC",
-   "units": 36.4293142707567,
-   "entry_price": 54.86,
-   "entry_ts": "2026-12-06T05:27:56Z",
-   "sol_entry_price": 58.88
-  },
-  "super-inu-2": {
-   "symbol": "SI",
-   "units": 140145.44497574342,
-   "entry_price": 0.01422648,
-   "entry_ts": "2026-12-06T05:47:49Z",
-   "sol_entry_price": 58.68
+  "comedian": {
+   "symbol": "BAN",
+   "units": 48053.56167393158,
+   "entry_price": 0.051474,
+   "entry_ts": "2026-12-14T17:19:55Z",
+   "sol_entry_price": 56.84
   }
  },
  "sol_start_price": 58.88,
@@ -57,6 +43,1932 @@
    "exit_ts": "2026-12-06T05:47:49Z",
    "return": -0.01359836110957302,
    "sol_return": -0.0039042607367170135,
+   "beat_sol": false
+  },
+  {
+   "id": "starknet",
+   "symbol": "STRK",
+   "entry_ts": "2026-12-06T05:27:56Z",
+   "exit_ts": "2026-12-07T00:52:50Z",
+   "return": -0.07842062907727332,
+   "sol_return": 0.03974184782608692,
+   "beat_sol": false
+  },
+  {
+   "id": "fight-2",
+   "symbol": "FIGHT",
+   "entry_ts": "2026-12-06T05:27:56Z",
+   "exit_ts": "2026-12-07T00:52:50Z",
+   "return": -0.0212417198988768,
+   "sol_return": 0.03974184782608692,
+   "beat_sol": false
+  },
+  {
+   "id": "quantus",
+   "symbol": "QTC",
+   "entry_ts": "2026-12-06T05:27:56Z",
+   "exit_ts": "2026-12-07T00:52:50Z",
+   "return": -0.2719650018228218,
+   "sol_return": 0.03974184782608692,
+   "beat_sol": false
+  },
+  {
+   "id": "stonk-3",
+   "symbol": "STONK",
+   "entry_ts": "2026-12-06T05:27:56Z",
+   "exit_ts": "2026-12-07T01:12:03Z",
+   "return": -0.08537711388878144,
+   "sol_return": 0.028023097826086918,
+   "beat_sol": false
+  },
+  {
+   "id": "woo-network",
+   "symbol": "WOO",
+   "entry_ts": "2026-12-07T00:52:50Z",
+   "exit_ts": "2026-12-07T01:49:44Z",
+   "return": 0.004720907569910615,
+   "sol_return": -0.010127409343351768,
+   "beat_sol": true
+  },
+  {
+   "id": "sanctum-2",
+   "symbol": "SANC",
+   "entry_ts": "2026-12-07T00:52:50Z",
+   "exit_ts": "2026-12-07T02:05:26Z",
+   "return": -0.08705037276206706,
+   "sol_return": 0.004083632799738668,
+   "beat_sol": false
+  },
+  {
+   "id": "fight-2",
+   "symbol": "FIGHT",
+   "entry_ts": "2026-12-07T01:12:03Z",
+   "exit_ts": "2026-12-07T02:17:53Z",
+   "return": -0.01639209621024007,
+   "sol_return": 0.018007599537419372,
+   "beat_sol": false
+  },
+  {
+   "id": "meteora",
+   "symbol": "MET",
+   "entry_ts": "2026-12-07T02:05:26Z",
+   "exit_ts": "2026-12-07T02:17:53Z",
+   "return": 0.005430694899481114,
+   "sol_return": 0.0024402147388971063,
+   "beat_sol": true
+  },
+  {
+   "id": "woo-network",
+   "symbol": "WOO",
+   "entry_ts": "2026-12-07T02:17:53Z",
+   "exit_ts": "2026-12-07T02:49:49Z",
+   "return": -0.012874075771940996,
+   "sol_return": -0.0029211295034079487,
+   "beat_sol": false
+  },
+  {
+   "id": "starknet",
+   "symbol": "STRK",
+   "entry_ts": "2026-12-07T02:17:53Z",
+   "exit_ts": "2026-12-07T02:49:49Z",
+   "return": -0.0204043947927246,
+   "sol_return": -0.0029211295034079487,
+   "beat_sol": false
+  },
+  {
+   "id": "moonbirds",
+   "symbol": "BIRB",
+   "entry_ts": "2026-12-07T02:49:49Z",
+   "exit_ts": "2026-12-07T03:11:14Z",
+   "return": -0.0005802197802198261,
+   "sol_return": 0.00341796875,
+   "beat_sol": false
+  },
+  {
+   "id": "stonk-3",
+   "symbol": "STONK",
+   "entry_ts": "2026-12-07T01:49:44Z",
+   "exit_ts": "2026-12-07T03:50:42Z",
+   "return": -0.032048681541582025,
+   "sol_return": 0.013366336633663378,
+   "beat_sol": false
+  },
+  {
+   "id": "sanctum-2",
+   "symbol": "SANC",
+   "entry_ts": "2026-12-07T03:11:14Z",
+   "exit_ts": "2026-12-07T04:20:06Z",
+   "return": -0.005503113861580089,
+   "sol_return": -0.0048661800486617945,
+   "beat_sol": false
+  },
+  {
+   "id": "fight-2",
+   "symbol": "FIGHT",
+   "entry_ts": "2026-12-07T02:49:49Z",
+   "exit_ts": "2026-12-07T04:49:46Z",
+   "return": -0.03241680597216645,
+   "sol_return": 0.0016276041666667407,
+   "beat_sol": false
+  },
+  {
+   "id": "jelly-my-jelly",
+   "symbol": "JELLYJELLY",
+   "entry_ts": "2026-12-07T00:52:50Z",
+   "exit_ts": "2026-12-07T05:07:33Z",
+   "return": -0.04214993624403507,
+   "sol_return": 0.007840574975498171,
+   "beat_sol": false
+  },
+  {
+   "id": "meteora",
+   "symbol": "MET",
+   "entry_ts": "2026-12-07T05:07:33Z",
+   "exit_ts": "2026-12-07T05:49:50Z",
+   "return": 0.0020146265678089303,
+   "sol_return": -0.00470016207455437,
+   "beat_sol": true
+  },
+  {
+   "id": "sanctum-2",
+   "symbol": "SANC",
+   "entry_ts": "2026-12-07T05:49:50Z",
+   "exit_ts": "2026-12-07T06:19:43Z",
+   "return": -0.008361204013378032,
+   "sol_return": 0.008630516202572824,
+   "beat_sol": false
+  },
+  {
+   "id": "zerebro",
+   "symbol": "ZEREBRO",
+   "entry_ts": "2026-12-07T04:49:46Z",
+   "exit_ts": "2026-12-07T06:49:43Z",
+   "return": 0.004020543606723992,
+   "sol_return": 0.010074748131296607,
+   "beat_sol": false
+  },
+  {
+   "id": "ai-rig-complex",
+   "symbol": "ARC",
+   "entry_ts": "2026-12-07T06:49:43Z",
+   "exit_ts": "2026-12-07T07:19:44Z",
+   "return": 0.01369326271105531,
+   "sol_return": -0.005308880308880326,
+   "beat_sol": true
+  },
+  {
+   "id": "stonk-3",
+   "symbol": "STONK",
+   "entry_ts": "2026-12-07T07:19:44Z",
+   "exit_ts": "2026-12-07T07:49:48Z",
+   "return": -0.01203290708557192,
+   "sol_return": -0.002749474365194904,
+   "beat_sol": false
+  },
+  {
+   "id": "starknet",
+   "symbol": "STRK",
+   "entry_ts": "2026-12-07T04:20:06Z",
+   "exit_ts": "2026-12-07T09:49:42Z",
+   "return": 0.05720598611162675,
+   "sol_return": 0.023634881825590703,
+   "beat_sol": true
+  },
+  {
+   "id": "fight-2",
+   "symbol": "FIGHT",
+   "entry_ts": "2026-12-07T06:19:43Z",
+   "exit_ts": "2026-12-07T09:49:42Z",
+   "return": -0.04095837608496711,
+   "sol_return": 0.013884404262189287,
+   "beat_sol": false
+  },
+  {
+   "id": "stonk-3",
+   "symbol": "STONK",
+   "entry_ts": "2026-12-07T09:49:42Z",
+   "exit_ts": "2026-12-07T10:19:52Z",
+   "return": -0.004920625443965099,
+   "sol_return": -0.00175159235668787,
+   "beat_sol": false
+  },
+  {
+   "id": "ai-rig-complex",
+   "symbol": "ARC",
+   "entry_ts": "2026-12-07T07:49:48Z",
+   "exit_ts": "2026-12-07T10:49:43Z",
+   "return": -0.007955060595457475,
+   "sol_return": 0.007460265974700064,
+   "beat_sol": false
+  },
+  {
+   "id": "starknet",
+   "symbol": "STRK",
+   "entry_ts": "2026-12-07T10:49:43Z",
+   "exit_ts": "2026-12-07T11:19:47Z",
+   "return": -0.03088604906368364,
+   "sol_return": -0.0019317450096586475,
+   "beat_sol": false
+  },
+  {
+   "id": "moonbirds",
+   "symbol": "BIRB",
+   "entry_ts": "2026-12-07T03:50:42Z",
+   "exit_ts": "2026-12-07T11:49:48Z",
+   "return": 0.0004894078165420535,
+   "sol_return": 0.009281875915974513,
+   "beat_sol": false
+  },
+  {
+   "id": "meteora",
+   "symbol": "MET",
+   "entry_ts": "2026-12-07T09:49:42Z",
+   "exit_ts": "2026-12-07T11:49:48Z",
+   "return": 0.01855915769509009,
+   "sol_return": -0.013057324840764384,
+   "beat_sol": true
+  },
+  {
+   "id": "peaq-2",
+   "symbol": "PEAQ",
+   "entry_ts": "2026-12-07T11:49:48Z",
+   "exit_ts": "2026-12-07T12:19:49Z",
+   "return": -0.028804602211479513,
+   "sol_return": -0.0027428202646013755,
+   "beat_sol": false
+  },
+  {
+   "id": "starknet",
+   "symbol": "STRK",
+   "entry_ts": "2026-12-07T11:49:48Z",
+   "exit_ts": "2026-12-07T12:19:49Z",
+   "return": -0.006762081035019851,
+   "sol_return": -0.0027428202646013755,
+   "beat_sol": false
+  },
+  {
+   "id": "nosana",
+   "symbol": "NOS",
+   "entry_ts": "2026-12-07T12:19:49Z",
+   "exit_ts": "2026-12-07T12:49:51Z",
+   "return": -0.003566274376485268,
+   "sol_return": -0.00550072803753443,
+   "beat_sol": true
+  },
+  {
+   "id": "stonk-3",
+   "symbol": "STONK",
+   "entry_ts": "2026-12-07T12:19:49Z",
+   "exit_ts": "2026-12-07T12:49:51Z",
+   "return": -0.012106420419369712,
+   "sol_return": -0.00550072803753443,
+   "beat_sol": false
+  },
+  {
+   "id": "sanctum-2",
+   "symbol": "SANC",
+   "entry_ts": "2026-12-07T12:49:51Z",
+   "exit_ts": "2026-12-07T13:19:54Z",
+   "return": -0.011152560665211086,
+   "sol_return": -0.0016268098259313302,
+   "beat_sol": false
+  },
+  {
+   "id": "ai-rig-complex",
+   "symbol": "ARC",
+   "entry_ts": "2026-12-07T11:19:47Z",
+   "exit_ts": "2026-12-07T14:06:03Z",
+   "return": -0.00778819818036125,
+   "sol_return": -0.015322580645161343,
+   "beat_sol": true
+  },
+  {
+   "id": "nosana",
+   "symbol": "NOS",
+   "entry_ts": "2026-12-07T13:19:54Z",
+   "exit_ts": "2026-12-07T14:06:03Z",
+   "return": -0.010249611349274157,
+   "sol_return": -0.005214274075281078,
+   "beat_sol": false
+  },
+  {
+   "id": "meteora",
+   "symbol": "MET",
+   "entry_ts": "2026-12-07T14:06:03Z",
+   "exit_ts": "2026-12-07T16:20:06Z",
+   "return": -0.00048383097364934624,
+   "sol_return": -0.0008190008190007703,
+   "beat_sol": true
+  },
+  {
+   "id": "super-inu-2",
+   "symbol": "SI",
+   "entry_ts": "2026-12-06T05:47:49Z",
+   "exit_ts": "2026-12-07T16:49:54Z",
+   "return": 0.06246239407077514,
+   "sol_return": 0.028118609406952988,
+   "beat_sol": true
+  },
+  {
+   "id": "starknet",
+   "symbol": "STRK",
+   "entry_ts": "2026-12-07T12:49:51Z",
+   "exit_ts": "2026-12-07T17:19:54Z",
+   "return": 0.013731780066407628,
+   "sol_return": -0.019196355945989896,
+   "beat_sol": true
+  },
+  {
+   "id": "fight-2",
+   "symbol": "FIGHT",
+   "entry_ts": "2026-12-07T10:19:52Z",
+   "exit_ts": "2026-12-07T17:49:50Z",
+   "return": 0.05372459815003072,
+   "sol_return": -0.037964587653533166,
+   "beat_sol": true
+  },
+  {
+   "id": "sanctum-2",
+   "symbol": "SANC",
+   "entry_ts": "2026-12-07T17:49:50Z",
+   "exit_ts": "2026-12-07T18:20:04Z",
+   "return": -0.0039054400932768685,
+   "sol_return": 0.003813629580500688,
+   "beat_sol": false
+  },
+  {
+   "id": "starknet",
+   "symbol": "STRK",
+   "entry_ts": "2026-12-07T18:20:04Z",
+   "exit_ts": "2026-12-07T19:19:48Z",
+   "return": -0.033646619945310596,
+   "sol_return": -0.016022464486290078,
+   "beat_sol": false
+  },
+  {
+   "id": "sanctum-2",
+   "symbol": "SANC",
+   "entry_ts": "2026-12-07T19:19:48Z",
+   "exit_ts": "2026-12-07T19:49:48Z",
+   "return": 0.00027220882200706953,
+   "sol_return": 0.0015108275977839813,
+   "beat_sol": false
+  },
+  {
+   "id": "starknet",
+   "symbol": "STRK",
+   "entry_ts": "2026-12-07T19:49:48Z",
+   "exit_ts": "2026-12-07T20:19:44Z",
+   "return": -0.01562969642320411,
+   "sol_return": -0.002011397921555469,
+   "beat_sol": false
+  },
+  {
+   "id": "quantus",
+   "symbol": "QTC",
+   "entry_ts": "2026-12-07T16:49:54Z",
+   "exit_ts": "2026-12-07T20:49:42Z",
+   "return": -0.00746467608637702,
+   "sol_return": -0.012597381070777347,
+   "beat_sol": true
+  },
+  {
+   "id": "super-inu-2",
+   "symbol": "SI",
+   "entry_ts": "2026-12-07T17:19:54Z",
+   "exit_ts": "2026-12-07T21:19:47Z",
+   "return": -0.08075303772297504,
+   "sol_return": -0.011776413999004864,
+   "beat_sol": false
+  },
+  {
+   "id": "sanctum-2",
+   "symbol": "SANC",
+   "entry_ts": "2026-12-07T21:19:47Z",
+   "exit_ts": "2026-12-07T22:49:52Z",
+   "return": 0.008158368326334653,
+   "sol_return": -0.0033568311513929583,
+   "beat_sol": true
+  },
+  {
+   "id": "super-inu-2",
+   "symbol": "SI",
+   "entry_ts": "2026-12-07T22:49:52Z",
+   "exit_ts": "2026-12-08T00:19:54Z",
+   "return": -0.0034115448635626544,
+   "sol_return": -0.0028629168070057887,
+   "beat_sol": false
+  },
+  {
+   "id": "sanctum-2",
+   "symbol": "SANC",
+   "entry_ts": "2026-12-08T00:19:54Z",
+   "exit_ts": "2026-12-08T01:19:54Z",
+   "return": -0.1061146177916853,
+   "sol_return": -0.0015200135112313218,
+   "beat_sol": false
+  },
+  {
+   "id": "super-inu-2",
+   "symbol": "SI",
+   "entry_ts": "2026-12-08T01:19:54Z",
+   "exit_ts": "2026-12-08T06:19:44Z",
+   "return": -0.022693789567796108,
+   "sol_return": 0.012009472259810527,
+   "beat_sol": false
+  },
+  {
+   "id": "ai-rig-complex",
+   "symbol": "ARC",
+   "entry_ts": "2026-12-07T16:20:06Z",
+   "exit_ts": "2026-12-08T08:49:42Z",
+   "return": -0.006675066323078793,
+   "sol_return": -0.021803278688524608,
+   "beat_sol": true
+  },
+  {
+   "id": "jelly-my-jelly",
+   "symbol": "JELLYJELLY",
+   "entry_ts": "2026-12-08T08:49:42Z",
+   "exit_ts": "2026-12-08T09:19:46Z",
+   "return": 0.01430335147227435,
+   "sol_return": 0.007876654935478511,
+   "beat_sol": true
+  },
+  {
+   "id": "claudia-2",
+   "symbol": "CLAUDIA",
+   "entry_ts": "2026-12-08T09:19:46Z",
+   "exit_ts": "2026-12-08T09:49:45Z",
+   "return": 0.0,
+   "sol_return": 0.0019953441968738606,
+   "beat_sol": false
+  },
+  {
+   "id": "jelly-my-jelly",
+   "symbol": "JELLYJELLY",
+   "entry_ts": "2026-12-08T09:49:45Z",
+   "exit_ts": "2026-12-08T10:19:51Z",
+   "return": 0.002230352259235291,
+   "sol_return": -0.004314636574842323,
+   "beat_sol": true
+  },
+  {
+   "id": "super-inu-2",
+   "symbol": "SI",
+   "entry_ts": "2026-12-08T10:19:51Z",
+   "exit_ts": "2026-12-08T10:49:41Z",
+   "return": -0.03417242607590054,
+   "sol_return": -0.005333333333333301,
+   "beat_sol": false
+  },
+  {
+   "id": "ai-rig-complex",
+   "symbol": "ARC",
+   "entry_ts": "2026-12-08T10:49:41Z",
+   "exit_ts": "2026-12-08T11:19:41Z",
+   "return": -0.0006583162424308453,
+   "sol_return": 0.011058981233244003,
+   "beat_sol": false
+  },
+  {
+   "id": "quantus",
+   "symbol": "QTC",
+   "entry_ts": "2026-12-08T06:19:44Z",
+   "exit_ts": "2026-12-08T12:19:40Z",
+   "return": -0.03923253150057282,
+   "sol_return": 0.009526993147250584,
+   "beat_sol": false
+  },
+  {
+   "id": "super-inu-2",
+   "symbol": "SI",
+   "entry_ts": "2026-12-08T11:19:41Z",
+   "exit_ts": "2026-12-08T16:19:44Z",
+   "return": -0.06929604301636194,
+   "sol_return": -0.022207490884985193,
+   "beat_sol": false
+  },
+  {
+   "id": "jelly-my-jelly",
+   "symbol": "JELLYJELLY",
+   "entry_ts": "2026-12-08T12:19:40Z",
+   "exit_ts": "2026-12-08T16:50:06Z",
+   "return": -0.01263507270747577,
+   "sol_return": -0.023178807947019875,
+   "beat_sol": true
+  },
+  {
+   "id": "kled-ai",
+   "symbol": "KLED",
+   "entry_ts": "2026-12-08T16:50:06Z",
+   "exit_ts": "2026-12-08T17:19:58Z",
+   "return": 0.0,
+   "sol_return": 0.0011864406779660275,
+   "beat_sol": false
+  },
+  {
+   "id": "comedian",
+   "symbol": "BAN",
+   "entry_ts": "2026-12-08T16:19:44Z",
+   "exit_ts": "2026-12-08T17:19:58Z",
+   "return": -0.07247591569311163,
+   "sol_return": 0.0011864406779660275,
+   "beat_sol": false
+  },
+  {
+   "id": "super-inu-2",
+   "symbol": "SI",
+   "entry_ts": "2026-12-08T17:19:58Z",
+   "exit_ts": "2026-12-08T17:49:59Z",
+   "return": 0.0042382959605702375,
+   "sol_return": 0.010496021669206046,
+   "beat_sol": false
+  },
+  {
+   "id": "jelly-my-jelly",
+   "symbol": "JELLYJELLY",
+   "entry_ts": "2026-12-08T17:19:58Z",
+   "exit_ts": "2026-12-08T18:19:50Z",
+   "return": 0.02064782351310268,
+   "sol_return": 0.028102251565938596,
+   "beat_sol": false
+  },
+  {
+   "id": "starknet",
+   "symbol": "STRK",
+   "entry_ts": "2026-12-07T20:49:42Z",
+   "exit_ts": "2026-12-08T18:19:50Z",
+   "return": -0.051738830429532534,
+   "sol_return": 0.0194728890381064,
+   "beat_sol": false
+  },
+  {
+   "id": "comedian",
+   "symbol": "BAN",
+   "entry_ts": "2026-12-08T18:19:50Z",
+   "exit_ts": "2026-12-08T19:19:57Z",
+   "return": -0.04116323671464628,
+   "sol_return": -0.003457928536143462,
+   "beat_sol": false
+  },
+  {
+   "id": "fight-2",
+   "symbol": "FIGHT",
+   "entry_ts": "2026-12-07T20:19:44Z",
+   "exit_ts": "2026-12-08T19:49:51Z",
+   "return": 0.004109112910492874,
+   "sol_return": 0.011588847833389204,
+   "beat_sol": false
+  },
+  {
+   "id": "jelly-my-jelly",
+   "symbol": "JELLYJELLY",
+   "entry_ts": "2026-12-08T19:19:57Z",
+   "exit_ts": "2026-12-08T20:19:45Z",
+   "return": -0.005977636729042279,
+   "sol_return": -0.0064441506939855175,
+   "beat_sol": true
+  },
+  {
+   "id": "claudia-2",
+   "symbol": "CLAUDIA",
+   "entry_ts": "2026-12-08T17:49:59Z",
+   "exit_ts": "2026-12-08T20:49:42Z",
+   "return": 0.08922892236776336,
+   "sol_return": 0.0036857094990785377,
+   "beat_sol": true
+  },
+  {
+   "id": "jelly-my-jelly",
+   "symbol": "JELLYJELLY",
+   "entry_ts": "2026-12-08T20:49:42Z",
+   "exit_ts": "2026-12-08T21:49:42Z",
+   "return": -0.00483299249387692,
+   "sol_return": 0.00016691704223004145,
+   "beat_sol": false
+  },
+  {
+   "id": "super-inu-2",
+   "symbol": "SI",
+   "entry_ts": "2026-12-08T21:49:42Z",
+   "exit_ts": "2026-12-08T22:19:46Z",
+   "return": -0.017344081363022568,
+   "sol_return": -0.00016688918558083188,
+   "beat_sol": false
+  },
+  {
+   "id": "starknet",
+   "symbol": "STRK",
+   "entry_ts": "2026-12-08T20:19:45Z",
+   "exit_ts": "2026-12-08T23:19:51Z",
+   "return": -0.021458466848668145,
+   "sol_return": -0.001995676035256966,
+   "beat_sol": false
+  },
+  {
+   "id": "jelly-my-jelly",
+   "symbol": "JELLYJELLY",
+   "entry_ts": "2026-12-08T22:19:46Z",
+   "exit_ts": "2026-12-08T23:49:46Z",
+   "return": -0.004887284335473696,
+   "sol_return": -0.0005007511266899023,
+   "beat_sol": false
+  },
+  {
+   "id": "super-inu-2",
+   "symbol": "SI",
+   "entry_ts": "2026-12-08T23:19:51Z",
+   "exit_ts": "2026-12-09T00:19:48Z",
+   "return": -0.03338454962822124,
+   "sol_return": -0.00233294450924848,
+   "beat_sol": false
+  },
+  {
+   "id": "claudia-2",
+   "symbol": "CLAUDIA",
+   "entry_ts": "2026-12-08T23:49:46Z",
+   "exit_ts": "2026-12-09T00:19:48Z",
+   "return": -0.038895804532631084,
+   "sol_return": -0.00016700066800279245,
+   "beat_sol": false
+  },
+  {
+   "id": "starknet",
+   "symbol": "STRK",
+   "entry_ts": "2026-12-09T00:19:48Z",
+   "exit_ts": "2026-12-09T01:19:44Z",
+   "return": -0.05032125686369571,
+   "sol_return": 0.0010021713713044278,
+   "beat_sol": false
+  },
+  {
+   "id": "jelly-my-jelly",
+   "symbol": "JELLYJELLY",
+   "entry_ts": "2026-12-09T00:19:48Z",
+   "exit_ts": "2026-12-09T02:19:46Z",
+   "return": -0.005718187346709924,
+   "sol_return": -0.0041757140471020415,
+   "beat_sol": false
+  },
+  {
+   "id": "super-inu-2",
+   "symbol": "SI",
+   "entry_ts": "2026-12-09T01:19:44Z",
+   "exit_ts": "2026-12-09T03:19:47Z",
+   "return": -0.001615288842000684,
+   "sol_return": -0.01334890705823455,
+   "beat_sol": true
+  },
+  {
+   "id": "kled-ai",
+   "symbol": "KLED",
+   "entry_ts": "2026-12-08T18:19:50Z",
+   "exit_ts": "2026-12-09T03:19:47Z",
+   "return": 0.0,
+   "sol_return": -0.02634612218014154,
+   "beat_sol": true
+  },
+  {
+   "id": "jelly-my-jelly",
+   "symbol": "JELLYJELLY",
+   "entry_ts": "2026-12-09T03:19:47Z",
+   "exit_ts": "2026-12-09T03:49:45Z",
+   "return": -0.003947933181282504,
+   "sol_return": 0.0021985455775408447,
+   "beat_sol": false
+  },
+  {
+   "id": "quantus",
+   "symbol": "QTC",
+   "entry_ts": "2026-12-09T03:19:47Z",
+   "exit_ts": "2026-12-09T04:19:53Z",
+   "return": 0.013546056592414368,
+   "sol_return": 0.007779468966683689,
+   "beat_sol": true
+  },
+  {
+   "id": "jelly-my-jelly",
+   "symbol": "JELLYJELLY",
+   "entry_ts": "2026-12-09T04:19:53Z",
+   "exit_ts": "2026-12-09T04:49:45Z",
+   "return": -0.0036346290613898935,
+   "sol_return": -0.0010068803490519418,
+   "beat_sol": false
+  },
+  {
+   "id": "claudia-2",
+   "symbol": "CLAUDIA",
+   "entry_ts": "2026-12-09T02:19:46Z",
+   "exit_ts": "2026-12-09T05:19:47Z",
+   "return": 0.0332023061354354,
+   "sol_return": -0.004360952700436016,
+   "beat_sol": true
+  },
+  {
+   "id": "quantus",
+   "symbol": "QTC",
+   "entry_ts": "2026-12-09T05:19:47Z",
+   "exit_ts": "2026-12-09T07:49:40Z",
+   "return": 0.0002970002970001939,
+   "sol_return": 0.01566711590296488,
+   "beat_sol": false
+  },
+  {
+   "id": "ethena",
+   "symbol": "ENA",
+   "entry_ts": "2026-12-08T19:49:51Z",
+   "exit_ts": "2026-12-09T08:19:52Z",
+   "return": -0.05566849816849817,
+   "sol_return": -0.0023244230449940284,
+   "beat_sol": false
+  },
+  {
+   "id": "fight-2",
+   "symbol": "FIGHT",
+   "entry_ts": "2026-12-09T07:49:40Z",
+   "exit_ts": "2026-12-09T11:19:42Z",
+   "return": -0.05116335917871495,
+   "sol_return": 0.0038148946757339264,
+   "beat_sol": false
+  },
+  {
+   "id": "quantus",
+   "symbol": "QTC",
+   "entry_ts": "2026-12-09T08:19:52Z",
+   "exit_ts": "2026-12-09T11:49:47Z",
+   "return": 0.0,
+   "sol_return": 0.01131635879514059,
+   "beat_sol": false
+  },
+  {
+   "id": "claudia-2",
+   "symbol": "CLAUDIA",
+   "entry_ts": "2026-12-09T11:19:42Z",
+   "exit_ts": "2026-12-09T13:49:53Z",
+   "return": -0.027181410055554966,
+   "sol_return": 0.028916060806345012,
+   "beat_sol": false
+  },
+  {
+   "id": "ore",
+   "symbol": "ORE",
+   "entry_ts": "2026-12-09T11:49:47Z",
+   "exit_ts": "2026-12-09T14:20:09Z",
+   "return": -0.002545176889793832,
+   "sol_return": 0.020075695244363922,
+   "beat_sol": false
+  },
+  {
+   "id": "ethena",
+   "symbol": "ENA",
+   "entry_ts": "2026-12-09T13:49:53Z",
+   "exit_ts": "2026-12-09T14:20:09Z",
+   "return": 0.004539546618754331,
+   "sol_return": -0.004496547294042141,
+   "beat_sol": true
+  },
+  {
+   "id": "kled-ai",
+   "symbol": "KLED",
+   "entry_ts": "2026-12-09T03:49:45Z",
+   "exit_ts": "2026-12-09T14:50:21Z",
+   "return": 0.0023353276240656307,
+   "sol_return": 0.06074924063449205,
+   "beat_sol": false
+  },
+  {
+   "id": "starknet",
+   "symbol": "STRK",
+   "entry_ts": "2026-12-09T14:20:09Z",
+   "exit_ts": "2026-12-09T15:20:20Z",
+   "return": -0.010668480381852419,
+   "sol_return": 0.008549766091304978,
+   "beat_sol": false
+  },
+  {
+   "id": "home",
+   "symbol": "HOME",
+   "entry_ts": "2026-12-09T14:50:21Z",
+   "exit_ts": "2026-12-09T15:50:06Z",
+   "return": -0.06417940735388017,
+   "sol_return": -0.0019090041361755627,
+   "beat_sol": false
+  },
+  {
+   "id": "comedian",
+   "symbol": "BAN",
+   "entry_ts": "2026-12-09T04:49:45Z",
+   "exit_ts": "2026-12-09T16:20:21Z",
+   "return": 0.14649746151692122,
+   "sol_return": 0.04905089870653456,
+   "beat_sol": true
+  },
+  {
+   "id": "starknet",
+   "symbol": "STRK",
+   "entry_ts": "2026-12-09T16:20:21Z",
+   "exit_ts": "2026-12-09T16:49:46Z",
+   "return": -0.004907777317503137,
+   "sol_return": -0.0024019215372298452,
+   "beat_sol": false
+  },
+  {
+   "id": "comedian",
+   "symbol": "BAN",
+   "entry_ts": "2026-12-09T16:49:46Z",
+   "exit_ts": "2026-12-09T18:49:45Z",
+   "return": -0.014926138695116942,
+   "sol_return": -0.0011235955056180247,
+   "beat_sol": false
+  },
+  {
+   "id": "silencio",
+   "symbol": "SLC",
+   "entry_ts": "2026-12-09T15:50:06Z",
+   "exit_ts": "2026-12-09T19:20:08Z",
+   "return": -0.018521435805108566,
+   "sol_return": -0.024545744341727738,
+   "beat_sol": true
+  },
+  {
+   "id": "starknet",
+   "symbol": "STRK",
+   "entry_ts": "2026-12-09T18:49:45Z",
+   "exit_ts": "2026-12-09T19:20:08Z",
+   "return": -0.02840300646566596,
+   "sol_return": -0.016551502490759984,
+   "beat_sol": false
+  },
+  {
+   "id": "claudia-2",
+   "symbol": "CLAUDIA",
+   "entry_ts": "2026-12-09T19:20:08Z",
+   "exit_ts": "2026-12-09T20:20:00Z",
+   "return": -0.0339658137927783,
+   "sol_return": 0.0009803921568627416,
+   "beat_sol": false
+  },
+  {
+   "id": "super-inu-2",
+   "symbol": "SI",
+   "entry_ts": "2026-12-09T16:20:21Z",
+   "exit_ts": "2026-12-09T20:49:53Z",
+   "return": -0.05837117393066504,
+   "sol_return": -0.014251401120896734,
+   "beat_sol": false
+  },
+  {
+   "id": "stonk-3",
+   "symbol": "STONK",
+   "entry_ts": "2026-12-07T14:06:03Z",
+   "exit_ts": "2026-12-10T02:19:49Z",
+   "return": 0.37200133960286097,
+   "sol_return": -0.003603603603603567,
+   "beat_sol": true
+  },
+  {
+   "id": "metaplex",
+   "symbol": "MPLX",
+   "entry_ts": "2026-12-10T02:19:49Z",
+   "exit_ts": "2026-12-10T03:19:48Z",
+   "return": -0.019197723946455025,
+   "sol_return": 0.0026302811112939306,
+   "beat_sol": false
+  },
+  {
+   "id": "stonk-3",
+   "symbol": "STONK",
+   "entry_ts": "2026-12-10T03:19:48Z",
+   "exit_ts": "2026-12-10T05:19:53Z",
+   "return": -0.005542825292624176,
+   "sol_return": -0.00229545827184785,
+   "beat_sol": false
+  },
+  {
+   "id": "fight-2",
+   "symbol": "FIGHT",
+   "entry_ts": "2026-12-09T14:20:09Z",
+   "exit_ts": "2026-12-10T06:49:51Z",
+   "return": 0.06451372335105088,
+   "sol_return": -0.018551379254718503,
+   "beat_sol": true
+  },
+  {
+   "id": "comedian",
+   "symbol": "BAN",
+   "entry_ts": "2026-12-09T19:20:08Z",
+   "exit_ts": "2026-12-10T07:20:07Z",
+   "return": 0.010568101623147363,
+   "sol_return": -0.008006535947712501,
+   "beat_sol": true
+  },
+  {
+   "id": "metaplex",
+   "symbol": "MPLX",
+   "entry_ts": "2026-12-10T05:19:53Z",
+   "exit_ts": "2026-12-10T07:20:07Z",
+   "return": -0.02412742933789347,
+   "sol_return": -0.0023007395234182493,
+   "beat_sol": false
+  },
+  {
+   "id": "fight-2",
+   "symbol": "FIGHT",
+   "entry_ts": "2026-12-10T07:20:07Z",
+   "exit_ts": "2026-12-10T07:49:49Z",
+   "return": -0.014944727073871067,
+   "sol_return": 0.00016471750947122388,
+   "beat_sol": false
+  },
+  {
+   "id": "zerebro",
+   "symbol": "ZEREBRO",
+   "entry_ts": "2026-12-10T06:49:51Z",
+   "exit_ts": "2026-12-10T08:19:56Z",
+   "return": -0.03798203641545439,
+   "sol_return": -0.009368836291913207,
+   "beat_sol": false
+  },
+  {
+   "id": "stonk-3",
+   "symbol": "STONK",
+   "entry_ts": "2026-12-10T07:20:07Z",
+   "exit_ts": "2026-12-10T08:19:56Z",
+   "return": -0.01285117958819948,
+   "sol_return": -0.007247570416735294,
+   "beat_sol": false
+  },
+  {
+   "id": "comedian",
+   "symbol": "BAN",
+   "entry_ts": "2026-12-10T07:49:49Z",
+   "exit_ts": "2026-12-10T09:19:44Z",
+   "return": -0.0599567627881028,
+   "sol_return": -0.01729249011857703,
+   "beat_sol": false
+  },
+  {
+   "id": "super-inu-2",
+   "symbol": "SI",
+   "entry_ts": "2026-12-10T08:19:56Z",
+   "exit_ts": "2026-12-10T09:19:44Z",
+   "return": -0.023414449566678375,
+   "sol_return": -0.009955201592832252,
+   "beat_sol": false
+  },
+  {
+   "id": "stonk-3",
+   "symbol": "STONK",
+   "entry_ts": "2026-12-10T09:19:44Z",
+   "exit_ts": "2026-12-10T09:49:47Z",
+   "return": -0.004664929382620753,
+   "sol_return": 0.002011060834590239,
+   "beat_sol": false
+  },
+  {
+   "id": "starknet",
+   "symbol": "STRK",
+   "entry_ts": "2026-12-09T20:20:00Z",
+   "exit_ts": "2026-12-10T10:19:53Z",
+   "return": -0.07509603087896488,
+   "sol_return": -0.02775057133529213,
+   "beat_sol": false
+  },
+  {
+   "id": "anonymous-cat",
+   "symbol": "ZCAT",
+   "entry_ts": "2026-12-10T09:49:47Z",
+   "exit_ts": "2026-12-10T10:19:53Z",
+   "return": -0.0699904565992161,
+   "sol_return": -0.0038467971232647447,
+   "beat_sol": false
+  },
+  {
+   "id": "omnibridge-bridged-zcash-solana",
+   "symbol": "ZEC",
+   "entry_ts": "2026-12-10T08:19:56Z",
+   "exit_ts": "2026-12-10T10:49:46Z",
+   "return": -0.01576723834431437,
+   "sol_return": -0.010287041645926753,
+   "beat_sol": false
+  },
+  {
+   "id": "anonymous-cat",
+   "symbol": "ZCAT",
+   "entry_ts": "2026-12-10T10:49:46Z",
+   "exit_ts": "2026-12-10T11:19:41Z",
+   "return": -0.041373612813602856,
+   "sol_return": 0.004526404023470265,
+   "beat_sol": false
+  },
+  {
+   "id": "pumpcade",
+   "symbol": "PUMPCADE",
+   "entry_ts": "2026-12-10T10:19:53Z",
+   "exit_ts": "2026-12-10T11:49:46Z",
+   "return": 0.00774295098546296,
+   "sol_return": 0.004365345869711268,
+   "beat_sol": true
+  },
+  {
+   "id": "metaplex",
+   "symbol": "MPLX",
+   "entry_ts": "2026-12-10T09:19:44Z",
+   "exit_ts": "2026-12-10T13:19:55Z",
+   "return": -0.020426687081474548,
+   "sol_return": 0.009552538964303636,
+   "beat_sol": false
+  },
+  {
+   "id": "stonk-3",
+   "symbol": "STONK",
+   "entry_ts": "2026-12-10T11:19:41Z",
+   "exit_ts": "2026-12-10T13:19:55Z",
+   "return": -0.010577339774970662,
+   "sol_return": 0.005340453938584844,
+   "beat_sol": false
+  },
+  {
+   "id": "starknet",
+   "symbol": "STRK",
+   "entry_ts": "2026-12-10T11:49:46Z",
+   "exit_ts": "2026-12-10T13:49:53Z",
+   "return": 0.017744589538418065,
+   "sol_return": 0.005182213306586414,
+   "beat_sol": true
+  },
+  {
+   "id": "comedian",
+   "symbol": "BAN",
+   "entry_ts": "2026-12-10T13:19:55Z",
+   "exit_ts": "2026-12-10T13:49:53Z",
+   "return": -0.013550724637681144,
+   "sol_return": -0.0018260292164674619,
+   "beat_sol": false
+  },
+  {
+   "id": "anonymous-cat",
+   "symbol": "ZCAT",
+   "entry_ts": "2026-12-10T13:19:55Z",
+   "exit_ts": "2026-12-10T14:19:59Z",
+   "return": 0.007776263396503946,
+   "sol_return": 0.0009960159362549792,
+   "beat_sol": true
+  },
+  {
+   "id": "pumpcade",
+   "symbol": "PUMPCADE",
+   "entry_ts": "2026-12-10T13:49:53Z",
+   "exit_ts": "2026-12-10T14:19:59Z",
+   "return": 0.009398653862279671,
+   "sol_return": 0.002827207716613822,
+   "beat_sol": true
+  },
+  {
+   "id": "claudia-2",
+   "symbol": "CLAUDIA",
+   "entry_ts": "2026-12-10T14:19:59Z",
+   "exit_ts": "2026-12-10T14:49:57Z",
+   "return": 0.0,
+   "sol_return": -0.001326699834162448,
+   "beat_sol": true
+  },
+  {
+   "id": "anonymous-cat",
+   "symbol": "ZCAT",
+   "entry_ts": "2026-12-10T14:49:57Z",
+   "exit_ts": "2026-12-10T15:20:06Z",
+   "return": -0.009864169330499162,
+   "sol_return": -0.010627698439056754,
+   "beat_sol": true
+  },
+  {
+   "id": "zerebro",
+   "symbol": "ZEREBRO",
+   "entry_ts": "2026-12-10T15:20:06Z",
+   "exit_ts": "2026-12-10T15:50:04Z",
+   "return": -0.007190988613210325,
+   "sol_return": -0.004531722054380571,
+   "beat_sol": false
+  },
+  {
+   "id": "meteora",
+   "symbol": "MET",
+   "entry_ts": "2026-12-10T13:49:53Z",
+   "exit_ts": "2026-12-10T16:19:44Z",
+   "return": -0.014750384755053747,
+   "sol_return": -0.014801263928155617,
+   "beat_sol": true
+  },
+  {
+   "id": "debridge",
+   "symbol": "DBR",
+   "entry_ts": "2026-12-10T15:50:04Z",
+   "exit_ts": "2026-12-10T17:19:54Z",
+   "return": -0.005621247464730139,
+   "sol_return": -0.0015174506828529166,
+   "beat_sol": false
+  },
+  {
+   "id": "apecoin",
+   "symbol": "APE",
+   "entry_ts": "2026-12-10T14:19:59Z",
+   "exit_ts": "2026-12-10T18:20:55Z",
+   "return": -0.012986508783849326,
+   "sol_return": -0.015422885572139333,
+   "beat_sol": true
+  },
+  {
+   "id": "debridge",
+   "symbol": "DBR",
+   "entry_ts": "2026-12-10T18:20:55Z",
+   "exit_ts": "2026-12-10T18:50:03Z",
+   "return": -0.010687705835907724,
+   "sol_return": -0.0065689742294088305,
+   "beat_sol": false
+  },
+  {
+   "id": "moonbirds",
+   "symbol": "BIRB",
+   "entry_ts": "2026-12-10T18:50:03Z",
+   "exit_ts": "2026-12-10T21:20:03Z",
+   "return": -0.009136638948773257,
+   "sol_return": -0.002882332994235237,
+   "beat_sol": false
+  },
+  {
+   "id": "meteora",
+   "symbol": "MET",
+   "entry_ts": "2026-12-10T21:20:03Z",
+   "exit_ts": "2026-12-10T21:49:45Z",
+   "return": 0.000684267209320355,
+   "sol_return": -0.0013603128719605895,
+   "beat_sol": true
+  },
+  {
+   "id": "starknet",
+   "symbol": "STRK",
+   "entry_ts": "2026-12-10T16:19:44Z",
+   "exit_ts": "2026-12-10T22:19:50Z",
+   "return": -0.03704627312277775,
+   "sol_return": -0.006583389601620526,
+   "beat_sol": false
+  },
+  {
+   "id": "zerebro",
+   "symbol": "ZEREBRO",
+   "entry_ts": "2026-12-10T17:50:00Z",
+   "exit_ts": "2026-12-10T22:19:50Z",
+   "return": -0.01754060157770143,
+   "sol_return": -0.006751054852320637,
+   "beat_sol": false
+  },
+  {
+   "id": "apecoin",
+   "symbol": "APE",
+   "entry_ts": "2026-12-10T21:49:45Z",
+   "exit_ts": "2026-12-10T22:19:50Z",
+   "return": -0.014962448330066547,
+   "sol_return": 0.0020432487655372977,
+   "beat_sol": false
+  },
+  {
+   "id": "geodnet",
+   "symbol": "GEOD",
+   "entry_ts": "2026-12-10T22:19:50Z",
+   "exit_ts": "2026-12-10T23:20:04Z",
+   "return": 0.006788223222037981,
+   "sol_return": -0.014103653355989731,
+   "beat_sol": true
+  },
+  {
+   "id": "grass",
+   "symbol": "GRASS",
+   "entry_ts": "2026-12-10T22:19:50Z",
+   "exit_ts": "2026-12-10T23:49:46Z",
+   "return": -0.012316689129854508,
+   "sol_return": -0.015972812234494538,
+   "beat_sol": true
+  },
+  {
+   "id": "silencio",
+   "symbol": "SLC",
+   "entry_ts": "2026-12-10T23:20:04Z",
+   "exit_ts": "2026-12-11T00:19:59Z",
+   "return": 0.006722729000380179,
+   "sol_return": -0.0006894174422613641,
+   "beat_sol": true
+  },
+  {
+   "id": "metaplex",
+   "symbol": "MPLX",
+   "entry_ts": "2026-12-10T22:19:50Z",
+   "exit_ts": "2026-12-11T00:19:59Z",
+   "return": 0.083377871709156,
+   "sol_return": -0.014783347493627974,
+   "beat_sol": true
+  },
+  {
+   "id": "zerebro",
+   "symbol": "ZEREBRO",
+   "entry_ts": "2026-12-11T00:19:59Z",
+   "exit_ts": "2026-12-11T00:49:52Z",
+   "return": 0.0025297342645906884,
+   "sol_return": 0.005001724732666579,
+   "beat_sol": false
+  },
+  {
+   "id": "silencio",
+   "symbol": "SLC",
+   "entry_ts": "2026-12-11T00:49:52Z",
+   "exit_ts": "2026-12-11T01:19:57Z",
+   "return": 0.0035694024205747965,
+   "sol_return": 0.005663291573708484,
+   "beat_sol": false
+  },
+  {
+   "id": "zerebro",
+   "symbol": "ZEREBRO",
+   "entry_ts": "2026-12-11T01:19:57Z",
+   "exit_ts": "2026-12-11T02:19:53Z",
+   "return": -0.008149011503268522,
+   "sol_return": -0.007849829351535886,
+   "beat_sol": false
+  },
+  {
+   "id": "apecoin",
+   "symbol": "APE",
+   "entry_ts": "2026-12-11T02:19:53Z",
+   "exit_ts": "2026-12-11T03:50:10Z",
+   "return": -0.03646788990825689,
+   "sol_return": -0.005675954592363253,
+   "beat_sol": false
+  },
+  {
+   "id": "silencio",
+   "symbol": "SLC",
+   "entry_ts": "2026-12-11T03:50:10Z",
+   "exit_ts": "2026-12-11T04:19:56Z",
+   "return": 0.0009989777901682206,
+   "sol_return": 0.00795710084760426,
+   "beat_sol": false
+  },
+  {
+   "id": "apecoin",
+   "symbol": "APE",
+   "entry_ts": "2026-12-11T04:19:56Z",
+   "exit_ts": "2026-12-11T05:19:52Z",
+   "return": -0.033573169316467366,
+   "sol_return": -0.007894285223957409,
+   "beat_sol": false
+  },
+  {
+   "id": "silencio",
+   "symbol": "SLC",
+   "entry_ts": "2026-12-11T05:19:52Z",
+   "exit_ts": "2026-12-11T05:50:00Z",
+   "return": 0.005887242000277126,
+   "sol_return": -0.00397855042380213,
+   "beat_sol": true
+  },
+  {
+   "id": "act-i-the-ai-prophecy",
+   "symbol": "ACT",
+   "entry_ts": "2026-12-11T05:50:00Z",
+   "exit_ts": "2026-12-11T06:20:05Z",
+   "return": 0.0,
+   "sol_return": -0.0031260854463355248,
+   "beat_sol": true
+  },
+  {
+   "id": "geodnet",
+   "symbol": "GEOD",
+   "entry_ts": "2026-12-10T23:49:46Z",
+   "exit_ts": "2026-12-11T07:50:00Z",
+   "return": -0.006899595057626495,
+   "sol_return": -0.015714039026074933,
+   "beat_sol": true
+  },
+  {
+   "id": "silencio",
+   "symbol": "SLC",
+   "entry_ts": "2026-12-11T06:20:05Z",
+   "exit_ts": "2026-12-11T08:19:43Z",
+   "return": -0.026981836505646006,
+   "sol_return": -0.00783972125435528,
+   "beat_sol": false
+  },
+  {
+   "id": "geodnet",
+   "symbol": "GEOD",
+   "entry_ts": "2026-12-11T08:19:43Z",
+   "exit_ts": "2026-12-11T09:49:47Z",
+   "return": -0.0060134306936396875,
+   "sol_return": 0.0033362598770851903,
+   "beat_sol": false
+  },
+  {
+   "id": "moonbirds",
+   "symbol": "BIRB",
+   "entry_ts": "2026-12-11T07:50:00Z",
+   "exit_ts": "2026-12-11T11:19:56Z",
+   "return": 0.00045796088674787683,
+   "sol_return": 0.006315789473684275,
+   "beat_sol": false
+  },
+  {
+   "id": "starknet",
+   "symbol": "STRK",
+   "entry_ts": "2026-12-11T00:19:59Z",
+   "exit_ts": "2026-12-11T12:19:55Z",
+   "return": -0.04059414579476406,
+   "sol_return": -0.008796136598827164,
+   "beat_sol": false
+  },
+  {
+   "id": "apecoin",
+   "symbol": "APE",
+   "entry_ts": "2026-12-11T11:19:56Z",
+   "exit_ts": "2026-12-11T12:19:55Z",
+   "return": -0.005977559328765647,
+   "sol_return": 0.0019177126917713228,
+   "beat_sol": false
+  },
+  {
+   "id": "moonbirds",
+   "symbol": "BIRB",
+   "entry_ts": "2026-12-11T12:19:55Z",
+   "exit_ts": "2026-12-11T13:20:04Z",
+   "return": -0.013849627833068423,
+   "sol_return": -0.0020880459370106186,
+   "beat_sol": false
+  },
+  {
+   "id": "silencio",
+   "symbol": "SLC",
+   "entry_ts": "2026-12-11T09:49:47Z",
+   "exit_ts": "2026-12-11T14:49:47Z",
+   "return": -0.011787280701754388,
+   "sol_return": -0.0143507175358768,
+   "beat_sol": true
+  },
+  {
+   "id": "starknet",
+   "symbol": "STRK",
+   "entry_ts": "2026-12-11T13:20:04Z",
+   "exit_ts": "2026-12-11T15:20:09Z",
+   "return": -0.004611648282144332,
+   "sol_return": -0.021447253705318303,
+   "beat_sol": true
+  },
+  {
+   "id": "grass",
+   "symbol": "GRASS",
+   "entry_ts": "2026-12-11T12:19:55Z",
+   "exit_ts": "2026-12-11T17:20:00Z",
+   "return": 0.03288356972294948,
+   "sol_return": -0.009570210544631919,
+   "beat_sol": true
+  },
+  {
+   "id": "kled-ai",
+   "symbol": "KLED",
+   "entry_ts": "2026-12-11T14:49:47Z",
+   "exit_ts": "2026-12-11T19:20:19Z",
+   "return": 0.0,
+   "sol_return": 0.0021306818181818787,
+   "beat_sol": false
+  },
+  {
+   "id": "super-inu-2",
+   "symbol": "SI",
+   "entry_ts": "2026-12-11T17:20:00Z",
+   "exit_ts": "2026-12-11T19:20:19Z",
+   "return": -0.06108446794383926,
+   "sol_return": -0.008432888264230609,
+   "beat_sol": false
+  },
+  {
+   "id": "grass",
+   "symbol": "GRASS",
+   "entry_ts": "2026-12-11T19:20:19Z",
+   "exit_ts": "2026-12-11T21:49:53Z",
+   "return": 0.02810994915987708,
+   "sol_return": 0.006555634301913527,
+   "beat_sol": true
+  },
+  {
+   "id": "apecoin",
+   "symbol": "APE",
+   "entry_ts": "2026-12-11T19:20:19Z",
+   "exit_ts": "2026-12-11T22:19:50Z",
+   "return": -0.01142287641827655,
+   "sol_return": 0.009036144578313365,
+   "beat_sol": false
+  },
+  {
+   "id": "kled-ai",
+   "symbol": "KLED",
+   "entry_ts": "2026-12-11T21:49:53Z",
+   "exit_ts": "2026-12-11T22:49:56Z",
+   "return": 0.0,
+   "sol_return": 0.00475268438655152,
+   "beat_sol": false
+  },
+  {
+   "id": "grass",
+   "symbol": "GRASS",
+   "entry_ts": "2026-12-11T22:19:50Z",
+   "exit_ts": "2026-12-11T23:19:44Z",
+   "return": 0.006869393607765506,
+   "sol_return": 0.005443371378402118,
+   "beat_sol": true
+  },
+  {
+   "id": "zerebro",
+   "symbol": "ZEREBRO",
+   "entry_ts": "2026-12-11T22:49:56Z",
+   "exit_ts": "2026-12-11T23:19:44Z",
+   "return": -0.0054381594055330496,
+   "sol_return": 0.0031534688156973356,
+   "beat_sol": false
+  },
+  {
+   "id": "fight-2",
+   "symbol": "FIGHT",
+   "entry_ts": "2026-12-10T10:19:53Z",
+   "exit_ts": "2026-12-12T00:19:55Z",
+   "return": 0.10030934189056229,
+   "sol_return": -0.036265950302216354,
+   "beat_sol": true
+  },
+  {
+   "id": "bio-protocol",
+   "symbol": "BIO",
+   "entry_ts": "2026-12-11T23:19:44Z",
+   "exit_ts": "2026-12-12T01:19:50Z",
+   "return": -0.06360293431392683,
+   "sol_return": 0.00227034579112817,
+   "beat_sol": false
+  },
+  {
+   "id": "fight-2",
+   "symbol": "FIGHT",
+   "entry_ts": "2026-12-12T01:19:50Z",
+   "exit_ts": "2026-12-12T01:49:39Z",
+   "return": -0.009784279687831465,
+   "sol_return": 0.0022652029970378074,
+   "beat_sol": false
+  },
+  {
+   "id": "super-inu-2",
+   "symbol": "SI",
+   "entry_ts": "2026-12-12T01:49:39Z",
+   "exit_ts": "2026-12-12T02:19:42Z",
+   "return": -0.02494889705859027,
+   "sol_return": -0.0015646731571627992,
+   "beat_sol": false
+  },
+  {
+   "id": "fight-2",
+   "symbol": "FIGHT",
+   "entry_ts": "2026-12-12T02:19:42Z",
+   "exit_ts": "2026-12-12T03:49:54Z",
+   "return": -0.015140332116760136,
+   "sol_return": 0.00435312554414069,
+   "beat_sol": false
+  },
+  {
+   "id": "apecoin",
+   "symbol": "APE",
+   "entry_ts": "2026-12-12T03:49:54Z",
+   "exit_ts": "2026-12-12T04:49:56Z",
+   "return": 0.005693713435989789,
+   "sol_return": 0.005894590846047265,
+   "beat_sol": false
+  },
+  {
+   "id": "ethena",
+   "symbol": "ENA",
+   "entry_ts": "2026-12-12T04:49:56Z",
+   "exit_ts": "2026-12-12T06:19:59Z",
+   "return": -0.010328675303294621,
+   "sol_return": -0.0017235436056532993,
+   "beat_sol": false
+  },
+  {
+   "id": "kled-ai",
+   "symbol": "KLED",
+   "entry_ts": "2026-12-11T23:19:44Z",
+   "exit_ts": "2026-12-12T09:19:43Z",
+   "return": 0.0,
+   "sol_return": 0.0094306671323785,
+   "beat_sol": false
+  },
+  {
+   "id": "super-inu-2",
+   "symbol": "SI",
+   "entry_ts": "2026-12-12T09:19:43Z",
+   "exit_ts": "2026-12-12T09:49:42Z",
+   "return": 0.007077328823741347,
+   "sol_return": -0.0015570934256055047,
+   "beat_sol": true
+  },
+  {
+   "id": "grass",
+   "symbol": "GRASS",
+   "entry_ts": "2026-12-12T00:19:55Z",
+   "exit_ts": "2026-12-12T10:19:42Z",
+   "return": -0.021276788163618443,
+   "sol_return": 0.00836236933797907,
+   "beat_sol": false
+  },
+  {
+   "id": "kled-ai",
+   "symbol": "KLED",
+   "entry_ts": "2026-12-12T09:49:42Z",
+   "exit_ts": "2026-12-12T10:19:42Z",
+   "return": 0.0,
+   "sol_return": 0.0029457632992548888,
+   "beat_sol": false
+  },
+  {
+   "id": "comedian",
+   "symbol": "BAN",
+   "entry_ts": "2026-12-12T10:19:42Z",
+   "exit_ts": "2026-12-12T10:49:47Z",
+   "return": 0.0017543211700399297,
+   "sol_return": 0.0019004837595024693,
+   "beat_sol": false
+  },
+  {
+   "id": "apecoin",
+   "symbol": "APE",
+   "entry_ts": "2026-12-12T06:19:59Z",
+   "exit_ts": "2026-12-12T11:19:41Z",
+   "return": -0.004095616902295873,
+   "sol_return": 0.002071823204419898,
+   "beat_sol": false
+  },
+  {
+   "id": "kled-ai",
+   "symbol": "KLED",
+   "entry_ts": "2026-12-12T11:19:41Z",
+   "exit_ts": "2026-12-12T11:49:41Z",
+   "return": 0.0,
+   "sol_return": 0.0,
+   "beat_sol": false
+  },
+  {
+   "id": "stonk-3",
+   "symbol": "STONK",
+   "entry_ts": "2026-12-12T10:49:47Z",
+   "exit_ts": "2026-12-12T12:19:40Z",
+   "return": 0.007502254283137999,
+   "sol_return": 0.00017244352474565794,
+   "beat_sol": true
+  },
+  {
+   "id": "super-inu-2",
+   "symbol": "SI",
+   "entry_ts": "2026-12-12T10:19:42Z",
+   "exit_ts": "2026-12-12T13:19:43Z",
+   "return": 0.10762875143319839,
+   "sol_return": 0.0,
+   "beat_sol": true
+  },
+  {
+   "id": "grass",
+   "symbol": "GRASS",
+   "entry_ts": "2026-12-12T12:19:40Z",
+   "exit_ts": "2026-12-12T13:19:43Z",
+   "return": 0.001045355316569907,
+   "sol_return": -0.002068965517241339,
+   "beat_sol": true
+  },
+  {
+   "id": "apecoin",
+   "symbol": "APE",
+   "entry_ts": "2026-12-12T11:49:41Z",
+   "exit_ts": "2026-12-12T14:49:38Z",
+   "return": -0.020134752465579497,
+   "sol_return": 0.002067539627842896,
+   "beat_sol": false
+  },
+  {
+   "id": "meta-2-2",
+   "symbol": "META",
+   "entry_ts": "2026-12-12T14:49:38Z",
+   "exit_ts": "2026-12-12T15:19:40Z",
+   "return": -0.035532994923857864,
+   "sol_return": -0.003266850068775806,
+   "beat_sol": false
+  },
+  {
+   "id": "apecoin",
+   "symbol": "APE",
+   "entry_ts": "2026-12-12T15:19:40Z",
+   "exit_ts": "2026-12-12T17:19:42Z",
+   "return": 0.006250618138660791,
+   "sol_return": -0.0031050543384508744,
+   "beat_sol": true
+  },
+  {
+   "id": "moonbirds",
+   "symbol": "BIRB",
+   "entry_ts": "2026-12-12T17:19:42Z",
+   "exit_ts": "2026-12-12T20:19:39Z",
+   "return": -0.007594272311250316,
+   "sol_return": -0.00467208859664292,
+   "beat_sol": false
+  },
+  {
+   "id": "grass",
+   "symbol": "GRASS",
+   "entry_ts": "2026-12-12T20:19:39Z",
+   "exit_ts": "2026-12-12T21:19:40Z",
+   "return": 0.0039995484872799025,
+   "sol_return": -0.0006954102920724292,
+   "beat_sol": true
+  },
+  {
+   "id": "silencio",
+   "symbol": "SLC",
+   "entry_ts": "2026-12-11T15:20:09Z",
+   "exit_ts": "2026-12-13T01:49:48Z",
+   "return": 0.10067641283002393,
+   "sol_return": 0.022095509622238163,
+   "beat_sol": true
+  },
+  {
+   "id": "apecoin",
+   "symbol": "APE",
+   "entry_ts": "2026-12-13T01:49:48Z",
+   "exit_ts": "2026-12-13T02:19:37Z",
+   "return": -0.007659819390691713,
+   "sol_return": 0.0024407252440725724,
+   "beat_sol": false
+  },
+  {
+   "id": "stonk-3",
+   "symbol": "STONK",
+   "entry_ts": "2026-12-12T13:19:43Z",
+   "exit_ts": "2026-12-13T05:19:41Z",
+   "return": 0.1259374608459074,
+   "sol_return": 0.008293020041465038,
+   "beat_sol": true
+  },
+  {
+   "id": "meta-2-2",
+   "symbol": "META",
+   "entry_ts": "2026-12-13T05:19:41Z",
+   "exit_ts": "2026-12-13T06:19:37Z",
+   "return": -0.05607476635514019,
+   "sol_return": -0.004112405757368043,
+   "beat_sol": false
+  },
+  {
+   "id": "jelly-my-jelly",
+   "symbol": "JELLYJELLY",
+   "entry_ts": "2026-12-09T22:49:59Z",
+   "exit_ts": "2026-12-13T08:49:45Z",
+   "return": 0.2022498413292837,
+   "sol_return": -0.07046548956661314,
+   "beat_sol": true
+  },
+  {
+   "id": "stonk-3",
+   "symbol": "STONK",
+   "entry_ts": "2026-12-13T06:19:37Z",
+   "exit_ts": "2026-12-13T09:19:48Z",
+   "return": -0.0703548737021541,
+   "sol_return": -0.003957329662766629,
+   "beat_sol": false
+  },
+  {
+   "id": "silencio",
+   "symbol": "SLC",
+   "entry_ts": "2026-12-13T08:49:45Z",
+   "exit_ts": "2026-12-13T10:19:46Z",
+   "return": 0.0055756627213146,
+   "sol_return": 0.0018994992229321994,
+   "beat_sol": true
+  },
+  {
+   "id": "stonk-3",
+   "symbol": "STONK",
+   "entry_ts": "2026-12-13T10:19:46Z",
+   "exit_ts": "2026-12-13T11:19:47Z",
+   "return": -0.015685240715721416,
+   "sol_return": -0.007411237504308832,
+   "beat_sol": false
+  },
+  {
+   "id": "gigachad-2",
+   "symbol": "GIGA",
+   "entry_ts": "2026-12-12T21:19:40Z",
+   "exit_ts": "2026-12-13T12:49:41Z",
+   "return": -0.09561907879928788,
+   "sol_return": -0.00017397355601944664,
+   "beat_sol": false
+  },
+  {
+   "id": "meta-2-2",
+   "symbol": "META",
+   "entry_ts": "2026-12-13T11:19:47Z",
+   "exit_ts": "2026-12-13T14:19:42Z",
+   "return": -0.03240740740740755,
+   "sol_return": -0.004341031429067499,
+   "beat_sol": false
+  },
+  {
+   "id": "silencio",
+   "symbol": "SLC",
+   "entry_ts": "2026-12-13T12:49:41Z",
+   "exit_ts": "2026-12-13T14:19:42Z",
+   "return": -0.022034628643058607,
+   "sol_return": -0.002262049765094698,
+   "beat_sol": false
+  },
+  {
+   "id": "jelly-my-jelly",
+   "symbol": "JELLYJELLY",
+   "entry_ts": "2026-12-13T09:19:48Z",
+   "exit_ts": "2026-12-13T16:19:44Z",
+   "return": -0.022511586846170717,
+   "sol_return": -0.004664017965106293,
+   "beat_sol": false
+  },
+  {
+   "id": "meta-2-2",
+   "symbol": "META",
+   "entry_ts": "2026-12-13T16:19:44Z",
+   "exit_ts": "2026-12-13T16:49:41Z",
+   "return": 0.0,
+   "sol_return": -0.004338771259979168,
+   "beat_sol": true
+  },
+  {
+   "id": "apecoin",
+   "symbol": "APE",
+   "entry_ts": "2026-12-13T14:19:42Z",
+   "exit_ts": "2026-12-13T16:49:41Z",
+   "return": -0.010843741622156067,
+   "sol_return": 0.0005231949773281119,
+   "beat_sol": false
+  },
+  {
+   "id": "metaplex",
+   "symbol": "MPLX",
+   "entry_ts": "2026-12-13T16:49:41Z",
+   "exit_ts": "2026-12-13T17:19:37Z",
+   "return": -0.009254981891649416,
+   "sol_return": 0.002788914066585324,
+   "beat_sol": false
+  },
+  {
+   "id": "comedian",
+   "symbol": "BAN",
+   "entry_ts": "2026-12-12T13:19:43Z",
+   "exit_ts": "2026-12-13T18:19:50Z",
+   "return": -0.0011604560776583561,
+   "sol_return": -0.0020732550103663705,
+   "beat_sol": true
+  },
+  {
+   "id": "meta-2-2",
+   "symbol": "META",
+   "entry_ts": "2026-12-13T18:19:50Z",
+   "exit_ts": "2026-12-13T18:49:56Z",
+   "return": -0.01449275362318836,
+   "sol_return": -0.0005193905817174604,
+   "beat_sol": false
+  },
+  {
+   "id": "apecoin",
+   "symbol": "APE",
+   "entry_ts": "2026-12-13T17:19:37Z",
+   "exit_ts": "2026-12-13T21:19:57Z",
+   "return": 0.015405507458118972,
+   "sol_return": 0.00712671649574137,
+   "beat_sol": true
+  },
+  {
+   "id": "meta-2-2",
+   "symbol": "META",
+   "entry_ts": "2026-12-13T21:19:57Z",
+   "exit_ts": "2026-12-14T01:19:39Z",
+   "return": -0.047169811320754707,
+   "sol_return": -0.006903693476009609,
+   "beat_sol": false
+  },
+  {
+   "id": "silencio",
+   "symbol": "SLC",
+   "entry_ts": "2026-12-13T16:49:41Z",
+   "exit_ts": "2026-12-14T02:19:47Z",
+   "return": 0.015719878555449096,
+   "sol_return": -0.002091685549938993,
+   "beat_sol": true
+  },
+  {
+   "id": "comedian",
+   "symbol": "BAN",
+   "entry_ts": "2026-12-13T18:49:56Z",
+   "exit_ts": "2026-12-14T02:19:47Z",
+   "return": -0.025273909006499506,
+   "sol_return": -0.00831456781569373,
+   "beat_sol": false
+  },
+  {
+   "id": "jelly-my-jelly",
+   "symbol": "JELLYJELLY",
+   "entry_ts": "2026-12-14T02:19:47Z",
+   "exit_ts": "2026-12-14T02:49:52Z",
+   "return": 0.0034910929951692538,
+   "sol_return": 0.009432314410480425,
+   "beat_sol": false
+  },
+  {
+   "id": "ethena",
+   "symbol": "ENA",
+   "entry_ts": "2026-12-14T02:19:47Z",
+   "exit_ts": "2026-12-14T06:40:15Z",
+   "return": 0.012203975121156896,
+   "sol_return": 0.015021834061135442,
+   "beat_sol": false
+  },
+  {
+   "id": "silencio",
+   "symbol": "SLC",
+   "entry_ts": "2026-12-14T02:49:52Z",
+   "exit_ts": "2026-12-14T06:40:15Z",
+   "return": -0.008065150680620081,
+   "sol_return": 0.00553729018861393,
+   "beat_sol": false
+  },
+  {
+   "id": "grass",
+   "symbol": "GRASS",
+   "entry_ts": "2026-12-14T06:40:15Z",
+   "exit_ts": "2026-12-14T13:19:39Z",
+   "return": -0.041907883667454016,
+   "sol_return": -0.01652039235931857,
+   "beat_sol": false
+  },
+  {
+   "id": "jelly-my-jelly",
+   "symbol": "JELLYJELLY",
+   "entry_ts": "2026-12-14T06:40:15Z",
+   "exit_ts": "2026-12-14T13:19:39Z",
+   "return": -0.04171684479903648,
+   "sol_return": -0.01652039235931857,
+   "beat_sol": false
+  },
+  {
+   "id": "official-trump",
+   "symbol": "TRUMP",
+   "entry_ts": "2026-12-14T13:19:39Z",
+   "exit_ts": "2026-12-14T17:19:55Z",
+   "return": -0.06567951539846828,
+   "sol_return": -0.005424321959754952,
+   "beat_sol": false
+  },
+  {
+   "id": "moonbirds",
+   "symbol": "BIRB",
+   "entry_ts": "2026-12-13T14:19:42Z",
+   "exit_ts": "2026-12-14T17:19:55Z",
+   "return": 0.02346363450756228,
+   "sol_return": -0.008719916288803642,
+   "beat_sol": true
+  },
+  {
+   "id": "apecoin",
+   "symbol": "APE",
+   "entry_ts": "2026-12-14T01:19:39Z",
+   "exit_ts": "2026-12-14T19:49:49Z",
+   "return": -0.021798974620206968,
+   "sol_return": -0.010427528675703845,
+   "beat_sol": false
+  },
+  {
+   "id": "ore",
+   "symbol": "ORE",
+   "entry_ts": "2026-12-14T17:19:55Z",
+   "exit_ts": "2026-12-14T19:49:49Z",
+   "return": -0.014309231353678564,
+   "sol_return": 0.0017593244194229474,
+   "beat_sol": false
+  },
+  {
+   "id": "pumpcade",
+   "symbol": "PUMPCADE",
+   "entry_ts": "2026-12-14T19:49:49Z",
+   "exit_ts": "2026-12-14T21:19:44Z",
+   "return": -0.04442801528626017,
+   "sol_return": -0.007903055848261231,
    "beat_sol": false
   }
  ]
