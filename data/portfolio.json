@@ -1,28 +1,35 @@
 {
  "inception": "2026-12-06T05:27:56Z",
  "start_capital": 10000.0,
- "cash": -9.094947017729282e-13,
+ "cash": -2.2737367544323206e-13,
  "positions": {
+  "jelly-my-jelly": {
+   "symbol": "JELLYJELLY",
+   "units": 32275.537853567075,
+   "entry_price": 0.054546,
+   "entry_ts": "2026-12-15T16:19:54Z",
+   "sol_entry_price": 55.3
+  },
   "fight-2": {
    "symbol": "FIGHT",
-   "units": 59307.41283934694,
+   "units": 44097.513101763834,
    "entry_price": 0.03163742,
    "entry_ts": "2026-12-13T02:19:37Z",
    "sol_entry_price": 57.5
   },
-  "silencio": {
-   "symbol": "SLC",
-   "units": 4864187.846485033,
-   "entry_price": 0.00050394,
-   "entry_ts": "2026-12-14T13:19:39Z",
-   "sol_entry_price": 57.15
+  "useless-3": {
+   "symbol": "USELESS",
+   "units": 20568.047851025414,
+   "entry_price": 0.085594,
+   "entry_ts": "2026-12-15T16:19:54Z",
+   "sol_entry_price": 55.3
   },
-  "comedian": {
-   "symbol": "BAN",
-   "units": 48053.56167393158,
-   "entry_price": 0.051474,
-   "entry_ts": "2026-12-14T17:19:55Z",
-   "sol_entry_price": 56.84
+  "moonbirds": {
+   "symbol": "BIRB",
+   "units": 26907.051731811116,
+   "entry_price": 0.065429,
+   "entry_ts": "2026-12-15T16:19:54Z",
+   "sol_entry_price": 55.3
   }
  },
  "sol_start_price": 58.88,
@@ -1969,6 +1976,33 @@
    "exit_ts": "2026-12-14T21:19:44Z",
    "return": -0.04442801528626017,
    "sol_return": -0.007903055848261231,
+   "beat_sol": false
+  },
+  {
+   "id": "silencio",
+   "symbol": "SLC",
+   "entry_ts": "2026-12-14T13:19:39Z",
+   "exit_ts": "2026-12-15T16:19:54Z",
+   "return": -0.03885383180537372,
+   "sol_return": -0.03237095363079623,
+   "beat_sol": false
+  },
+  {
+   "id": "pumpcade",
+   "symbol": "PUMPCADE",
+   "entry_ts": "2026-12-15T00:51:33Z",
+   "exit_ts": "2026-12-15T16:19:54Z",
+   "return": -0.03890668992601909,
+   "sol_return": -0.007537688442211032,
+   "beat_sol": false
+  },
+  {
+   "id": "comedian",
+   "symbol": "BAN",
+   "entry_ts": "2026-12-14T17:19:55Z",
+   "exit_ts": "2026-12-15T16:19:54Z",
+   "return": -0.0625735322687182,
+   "sol_return": -0.027093596059113434,
    "beat_sol": false
   }
  ]

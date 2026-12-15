@@ -37,51 +37,69 @@ footer{color:var(--dim);font-size:13px;margin-top:34px;border-top:1px solid var(
 <p class="sub">An autonomous agent that ranks Solana's long tail by <b>momentum</b>
 (rate of change, never level), commits its picks to a paper portfolio, and
 <b>grades itself against just holding SOL</b> — in public, win or lose.
-Last cycle: 2026-12-14T23:19:57Z. Data by Coingecko API.</p>
+Last cycle: 2026-12-15T16:19:54Z. Data by Coingecko API.</p>
 
     <div class="ledger">
       <div class="stat"><div class="k">Paper portfolio</div>
-        <div class="v">$7,295</div>
-        <div><span class="down">-27.05%</span> since inception</div></div>
+        <div class="v">$7,042</div>
+        <div><span class="down">-29.58%</span> since inception</div></div>
       <div class="stat"><div class="k">Just holding SOL</div>
-        <div class="v">$9,397</div>
-        <div><span class="down">-6.03%</span> same window</div></div>
+        <div class="v">$9,392</div>
+        <div><span class="down">-6.08%</span> same window</div></div>
       <div class="stat"><div class="k">Agent vs SOL</div>
-        <div class="v"><span class="down">-21.02%</span></div>
+        <div class="v"><span class="down">-23.50%</span></div>
         <div>the agent is BEHIND buy-and-hold — it says so itself</div></div>
       <div class="stat"><div class="k">Pick hit-rate vs SOL</div>
-        <div class="v">67/216 (31%)</div>
+        <div class="v">67/219 (31%)</div>
         <div>closed picks only</div></div>
       <div class="stat"><div class="k">Record</div>
-        <div class="v">272 cycles</div>
+        <div class="v">274 cycles</div>
         <div>since 2026-12-06T05:27:56Z</div></div>
     </div>
-    <div class="verify" style="margin-top:12px"><b>Tamper-evident record:</b> <span class="up">chain verified · 272 entries</span>.
+    <div class="verify" style="margin-top:12px"><b>Tamper-evident record:</b> <span class="up">chain verified · 274 entries</span>.
     Every decision above was hash-chained to the CoinGecko snapshot that caused it
     <i>before</i> its outcome was known. Check it yourself:
     <code>python3 agent.py --verify</code></div>
 <h2>Current picks</h2>
 
-    <div class="card"><span class="score">score 11.457</span>
-      <h3>#1 FIGHT · FIGHT</h3>
-      <div class="meta">$0.0409984 · 1h +1.3% · 24h +7.6% ·
-      7d +73.9% · volume accel ×1.06 · turnover 24.4% ·
-      pool reserves $145,333</div>
-      <p>Momentum is positive on all three windows (1h +1.3%, 24h +7.6%, 7d +73.9%). 24h turnover is 24.4% of market cap. top pools hold $145,333 of reserves, so the position is exitable. on-chain check: mint authority still active, no freeze authority.</p><span class="flag">mint authority active (supply can be inflated)</span><span class="flag">on-chain total supply differs from CoinGecko&#x27;s by 10.6%</span></div>
-    <div class="card"><span class="score">score 5.768</span>
-      <h3>#2 SLC · Silencio</h3>
-      <div class="meta">$0.00049988 · 1h -0.8% · 24h -0.9% ·
-      7d +37.0% · volume accel ×1.07 · turnover 1.8% ·
-      pool reserves $844,499</div>
-      <p>Momentum is mixed but net positive (1h -0.8%, 24h -0.9%, 7d +37.0%). 24h turnover is 1.8% of market cap. top pools hold $844,499 of reserves, so the position is exitable. on-chain check: mint authority still active, no freeze authority.</p><span class="flag">mint authority active (supply can be inflated)</span></div>
-    <div class="card"><span class="score">score 4.691</span>
-      <h3>#3 BAN · Comedian</h3>
-      <div class="meta">$0.0506 · 1h -0.5% · 24h -5.8% ·
-      7d +37.4% · volume accel ×1.03 · turnover 3.0% ·
-      pool reserves $1,864,792</div>
-      <p>Momentum is mixed but net positive (1h -0.5%, 24h -5.8%, 7d +37.4%). 24h turnover is 3.0% of market cap. top pools hold $1,864,792 of reserves, so the position is exitable. on-chain check: mint authority renounced, no freeze authority. on-chain total supply matches CoinGecko&#x27;s.</p></div><div class='card'><h3>Rejected by the gates this cycle</h3><table><tr><td>WOO</td><td>freeze authority active — holders can be frozen; not pickable</td></tr><tr><td>PORTAL</td><td>liquidity gate: top pools hold only $30,700 (&lt; $50,000)</td></tr><tr><td>STAR</td><td>freeze authority active — holders can be frozen; not pickable</td></tr><tr><td>SPCX</td><td>freeze authority active — holders can be frozen; not pickable</td></tr><tr><td>SPCXON</td><td>freeze authority active — holders can be frozen; not pickable</td></tr><tr><td>ANTX</td><td>freeze authority active — holders can be frozen; not pickable</td></tr><tr><td>ANTON</td><td>freeze authority active — holders can be frozen; not pickable</td></tr></table></div>
+    <div class="card"><span class="score">score 9.801</span>
+      <h3>#1 JELLYJELLY · Jelly-My-Jelly</h3>
+      <div class="meta">$0.054546 · 1h -0.5% · 24h +11.0% ·
+      7d +22.5% · volume accel ×1.73 · turnover 10.0% ·
+      pool reserves $3,669,961</div>
+      <p>Momentum is mixed but net positive (1h -0.5%, 24h +11.0%, 7d +22.5%). trading volume is running 1.7× its own recent median pace — the move is accelerating, not just large. 24h turnover is 10.0% of market cap. top pools hold $3,669,961 of reserves, so the position is exitable. on-chain check: mint authority renounced, no freeze authority. on-chain total supply matches CoinGecko&#x27;s.</p></div>
+    <div class="card"><span class="score">score 7.154</span>
+      <h3>#2 FIGHT · FIGHT</h3>
+      <div class="meta">$0.0399229 · 1h -4.5% · 24h -2.2% ·
+      7d +72.9% · volume accel ×0.87 · turnover 24.3% ·
+      pool reserves $133,343</div>
+      <p>Momentum is mixed but net positive (1h -4.5%, 24h -2.2%, 7d +72.9%). 24h turnover is 24.3% of market cap. top pools hold $133,343 of reserves, so the position is exitable. on-chain check: mint authority still active, no freeze authority.</p><span class="flag">mint authority active (supply can be inflated)</span><span class="flag">on-chain total supply differs from CoinGecko&#x27;s by 10.6%</span></div>
+    <div class="card"><span class="score">score 3.738</span>
+      <h3>#3 USELESS · Useless Coin</h3>
+      <div class="meta">$0.085594 · 1h +0.8% · 24h +5.6% ·
+      7d +5.3% · volume accel ×1.03 · turnover 12.2% ·
+      pool reserves $2,903,910</div>
+      <p>Momentum is positive on all three windows (1h +0.8%, 24h +5.6%, 7d +5.3%). 24h turnover is 12.2% of market cap. top pools hold $2,903,910 of reserves, so the position is exitable. on-chain check: mint authority renounced, no freeze authority. on-chain total supply matches CoinGecko&#x27;s.</p></div>
+    <div class="card"><span class="score">score 3.725</span>
+      <h3>#4 BIRB · Moonbirds</h3>
+      <div class="meta">$0.065429 · 1h -1.5% · 24h -0.3% ·
+      7d +13.6% · volume accel ×1.29 · turnover 38.3% ·
+      pool reserves $1,554,225</div>
+      <p>Momentum is mixed but net positive (1h -1.5%, 24h -0.3%, 7d +13.6%). 24h turnover is 38.3% of market cap. top pools hold $1,554,225 of reserves, so the position is exitable. on-chain check: mint authority renounced, no freeze authority. on-chain total supply matches CoinGecko&#x27;s.</p></div><div class='card'><h3>Rejected by the gates this cycle</h3><table><tr><td>FRAX</td><td>liquidity gate: top pools hold only $2 (&lt; $50,000)</td></tr><tr><td>WOO</td><td>freeze authority active — holders can be frozen; not pickable</td></tr><tr><td>ANTX</td><td>freeze authority active — holders can be frozen; not pickable</td></tr><tr><td>ANTON</td><td>freeze authority active — holders can be frozen; not pickable</td></tr><tr><td>SPCX</td><td>freeze authority active — holders can be frozen; not pickable</td></tr><tr><td>PREOPAI</td><td>freeze authority active — holders can be frozen; not pickable</td></tr></table></div>
 <h2>Decision journal</h2>
 
+    <div class="jentry"><b>Cycle 274</b> · 2026-12-15T16:19:54Z ·
+    universe 139 · SOL $55.30<br>
+    BUY JELLYJELLY, HOLD FIGHT, BUY USELESS, BUY BIRB<br>
+    <span class="meta">Portfolio $7,042 (<span class="down">-29.58%</span>)
+    vs SOL $9,392 (<span class="down">-6.08%</span>) ·
+    entry hash <code>fc020561415dd14f…</code></span></div>
+    <div class="jentry"><b>Cycle 273</b> · 2026-12-15T00:51:33Z ·
+    universe 138 · SOL $55.72<br>
+    HOLD FIGHT, HOLD SLC, BUY PUMPCADE, HOLD BAN<br>
+    <span class="meta">Portfolio $7,325 (<span class="down">-26.75%</span>)
+    vs SOL $9,463 (<span class="down">-5.37%</span>) ·
+    entry hash <code>e9b7a78709192938…</code></span></div>
     <div class="jentry"><b>Cycle 272</b> · 2026-12-14T23:19:57Z ·
     universe 135 · SOL $55.33<br>
     HOLD FIGHT, HOLD SLC, HOLD BAN<br>
@@ -142,18 +160,6 @@ Last cycle: 2026-12-14T23:19:57Z. Data by Coingecko API.</p>
     <span class="meta">Portfolio $7,489 (<span class="down">-25.11%</span>)
     vs SOL $9,723 (<span class="down">-2.77%</span>) ·
     entry hash <code>eb1e8d2220644288…</code></span></div>
-    <div class="jentry"><b>Cycle 262</b> · 2026-12-14T01:19:39Z ·
-    universe 128 · SOL $57.54<br>
-    HOLD FIGHT, HOLD BIRB, HOLD SLC, BUY APE, HOLD BAN<br>
-    <span class="meta">Portfolio $7,494 (<span class="down">-25.06%</span>)
-    vs SOL $9,772 (<span class="down">-2.28%</span>) ·
-    entry hash <code>b78e2c4a407ee5f6…</code></span></div>
-    <div class="jentry"><b>Cycle 261</b> · 2026-12-13T21:19:57Z ·
-    universe 129 · SOL $57.94<br>
-    HOLD FIGHT, HOLD BIRB, BUY META, HOLD BAN, HOLD SLC<br>
-    <span class="meta">Portfolio $7,639 (<span class="down">-23.61%</span>)
-    vs SOL $9,840 (<span class="down">-1.60%</span>) ·
-    entry hash <code>d0654177dda62d37…</code></span></div>
 <footer>
 <b>How it decides:</b> deterministic scoring over CoinGecko market data —
 multi-window momentum (1h/24h/7d, saturating-transformed so one parabolic print
